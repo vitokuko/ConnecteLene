@@ -1,0 +1,313 @@
+{
+  "nav": {
+    "home": "Home",
+    "circles": "Circles",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "companies": "Companies",
+    "opportunities": "Opportunities",
+    "howItWorks": "How it works",
+    "guidelines": "Community guidelines",
+    "privacy": "Privacy",
+    "terms": "Terms of use",
+    "settings": "Settings",
+    "menu": "Menu",
+    "directory": "Directory",
+    "about": "About",
+    "events": "Events",
+    "blog": "Blog",
+    "posts": "Posts"
+  },
+  "common": {
+    "close": "Close",
+    "back": "Back",
+    "share": "Share",
+    "moreOptions": "More options",
+    "copyLink": "Copy link",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "save": "Save",
+    "done": "Done"
+  },
+  "search": {
+    "placeholder": "Search for a member, a skill…"
+  },
+  "auth": {
+    "login": "Log in",
+    "logout": "Log out",
+    "join": "Join ConnectLène",
+    "forgot": "Forgot your password?",
+    "sendCode": "Send me the code",
+    "checkEmail": "Check your email",
+    "code": "6-digit code",
+    "newPassword": "New password",
+    "showPassword": "Show password",
+    "signup": "Sign up"
+  },
+  "brand": {
+    "tagline": "The selective network for African talent",
+    "positioning": "African talent, all over the world",
+    "oneCommunity": "One community, no borders.",
+    "threeSteps": "Word of mouth, in three steps",
+    "cta": "Your network is worth more than your CV."
+  },
+  "home": {
+    "title": "Who can help you today?"
+  },
+  "post": {
+    "request": "Request",
+    "create": "Post to the feed",
+    "requestsList": "Community requests",
+    "lookingFor": "Looking for: {skill}",
+    "publish": "Post",
+    "iKnowSomeone": "I know someone",
+    "iCanHelp": "I can help",
+    "counts": "{replies, plural, one {# reply} other {# replies}} · {mentions, plural, one {# mention} other {# mentions}}",
+    "markSolved": "Mark as solved",
+    "solved": "Request solved",
+    "thanks": "Send my thanks",
+    "noun": "Post",
+    "placeholder": "What’s new?",
+    "helpful": "Helpful",
+    "hide": "Hide this post",
+    "audience": {
+      "label": "Where to post (one or more)",
+      "network": "The whole network",
+      "circle": "A circle"
+    },
+    "published": "Request posted"
+  },
+  "mention": {
+    "action": "Mention someone",
+    "noun": "Mention"
+  },
+  "circle": {
+    "noun": "Circle",
+    "join": "Join the circle",
+    "leave": "Leave the circle"
+  },
+  "event": {
+    "noun": "Meetup",
+    "going": "I’m going",
+    "addCalendar": "Add to my calendar",
+    "upcoming": "Upcoming events",
+    "seeAll": "See all events",
+    "register": "Register for the event",
+    "formTitle": "Register",
+    "confirm": "Confirm my registration",
+    "confirmed": "Your registration is confirmed",
+    "free": "Free",
+    "programme": "Programme",
+    "organisedBy": "Organised by",
+    "propose": "Propose an event",
+    "share": "Share the event"
+  },
+  "invite": {
+    "sponsor": "Sponsor",
+    "action": "Invite someone you trust",
+    "link": "Your personal link",
+    "whatsapp": "Share on WhatsApp",
+    "mine": "My invitations",
+    "from": "{name} invites you",
+    "accept": "Accept the invitation",
+    "remind": "Send a reminder",
+    "shareVia": "Share my link"
+  },
+  "cap": {
+    "title": "Heading to…",
+    "question": "Where are you headed?",
+    "submit": "Set course",
+    "notifyCity": "Let members in {city} know",
+    "welcomers": "They can welcome you in {city}"
+  },
+  "comment": {
+    "noun": "Comment",
+    "reply": "Reply"
+  },
+  "profile": {
+    "available": "Available to help",
+    "verified": "Verified member",
+    "getVerified": "Get verified",
+    "badgeRequested": "Verification requested",
+    "experience": "Experience",
+    "import": "Import my experience",
+    "canHelpWith": "Can help with",
+    "edit": "Edit my profile",
+    "view": "View profile",
+    "completion": "Profile {percent}% complete"
+  },
+  "reco": {
+    "noun": "Recommendation",
+    "action": "Recommend a member",
+    "private": "Your recommendation stays private.",
+    "send": "Send recommendation"
+  },
+  "message": {
+    "writeTo": "Message {name}",
+    "whatsapp": "Continue on WhatsApp",
+    "failed": "Not sent · Retry",
+    "edit": "Edit",
+    "edited": "edited",
+    "copy": "Copy text",
+    "deleteForAll": "Delete for everyone",
+    "deletedByMe": "You deleted this message",
+    "typing": "{name} is typing…",
+    "read": "Read",
+    "attach": {
+      "label": "Attach",
+      "media": "Photo or video",
+      "camera": "Camera",
+      "document": "Document",
+      "gif": "GIF",
+      "link": "Link"
+    },
+    "voice": "Voice message",
+    "transcript": "Transcript available"
+  },
+  "network": {
+    "offline": "No connection. Your messages will be sent once you’re back online."
+  },
+  "notif": {
+    "markAllRead": "Mark all as read"
+  },
+  "company": {
+    "page": "Company page"
+  },
+  "job": {
+    "interested": "I’m interested",
+    "shareWithMember": "Share with a member",
+    "contactsThere": "My contacts work there",
+    "international": "Open to international candidates",
+    "type": {
+      "permanent": "Permanent contract",
+      "fixedTerm": "Fixed-term contract",
+      "internship": "Internship"
+    },
+    "mode": {
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    }
+  },
+  "settings": {
+    "language": "Language",
+    "appearance": "Appearance",
+    "visibility": "Visibility",
+    "inSearch": "Appear in search",
+    "autosave": "Changes are saved automatically.",
+    "readReceipts": "Read receipts",
+    "typing": "Typing indicator",
+    "onlineStatus": "My online status",
+    "whoCanMessage": {
+      "label": "Who can message me",
+      "all": "All members",
+      "circles": "My circles only"
+    },
+    "notifPreview": "Show message preview in notifications"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Automatic",
+    "autoHint": "Matches your device"
+  },
+  "account": {
+    "delete": "Delete my account",
+    "keep": "Keep my account",
+    "export": "Download my data"
+  },
+  "report": {
+    "action": "Report",
+    "post": "Report post",
+    "reason": {
+      "harassment": "Harassment or hurtful language",
+      "spam": "Unsolicited selling or spam",
+      "fake": "Fake identity",
+      "inappropriate": "Inappropriate content",
+      "other": "Other reason"
+    },
+    "send": "Send report",
+    "thanks": "Thanks, we’re on it",
+    "conversation": "Report conversation"
+  },
+  "block": {
+    "action": "Block",
+    "also": "Also block this person"
+  },
+  "state": {
+    "loading": "Loading…",
+    "noResults": "No one yet",
+    "askCommunity": "Ask the community",
+    "emptyFeed": "Your feed is quiet for now"
+  },
+  "onboarding": {
+    "checklist": "Getting started"
+  },
+  "toast": {
+    "postDeleted": "Post deleted · Undo"
+  },
+  "cookies": {
+    "title": "Cookies, only if you want them",
+    "reject": "Reject all",
+    "accept": "Accept all",
+    "customize": "Customize"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "verifications": "Verifications",
+    "reports": "Reports",
+    "status": {
+      "toReview": "To review",
+      "incomplete": "Incomplete",
+      "urgent": "Urgent",
+      "suspended": "Suspended",
+      "verified": "Verified",
+      "notVerified": "Not verified"
+    },
+    "approveBadge": "Approve badge",
+    "askDetails": "Ask for more details",
+    "decline": "Decline request",
+    "dismiss": "Dismiss",
+    "warn": "Warn",
+    "suspend30": "Suspend for 30 days",
+    "ban": "Ban permanently",
+    "applyDecision": "Apply decision",
+    "grantAccess": "Approve and grant access",
+    "log": "Recent decisions",
+    "export": "Export list",
+    "login": {
+      "title": "Team space"
+    },
+    "2fa": "Two-step verification",
+    "backupCode": "Use a backup code"
+  },
+  "access": {
+    "request": "Request access",
+    "directoryMembersOnly": "The directory is for members only",
+    "postsMembersOnly": "Posts are for members only",
+    "haveReferral": "Got a referral link?",
+    "postsBadge": "Members-only posts"
+  },
+  "blog": {
+    "latest": "Latest articles",
+    "read": "Read the blog",
+    "all": "All articles",
+    "featured": "Featured",
+    "readingTime": "{minutes} min read",
+    "share": "Share the article",
+    "newsletter": "Never miss an article",
+    "subscribe": "Subscribe"
+  },
+  "share": {
+    "sms": "Text message",
+    "email": "Email",
+    "otherApps": "Other apps"
+  },
+  "conv": {
+    "markUnread": "Mark as unread",
+    "mute": "Mute",
+    "archive": "Archive",
+    "deleteForMe": "Delete from my inbox"
+  }
+}

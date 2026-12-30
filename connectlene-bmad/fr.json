@@ -1,0 +1,313 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "circles": "Cercles",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "profile": "Profil",
+    "companies": "Entreprises",
+    "opportunities": "Opportunités",
+    "howItWorks": "Comment ça marche",
+    "guidelines": "Charte de la communauté",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation",
+    "settings": "Réglages",
+    "menu": "Menu",
+    "directory": "Annuaire",
+    "about": "À propos",
+    "events": "Événements",
+    "blog": "Blog",
+    "posts": "Publications"
+  },
+  "common": {
+    "close": "Fermer",
+    "back": "Retour",
+    "share": "Partager",
+    "moreOptions": "Plus d’options",
+    "copyLink": "Copier le lien",
+    "cancel": "Annuler",
+    "continue": "Continuer",
+    "confirm": "Valider",
+    "save": "Enregistrer",
+    "done": "Terminé"
+  },
+  "search": {
+    "placeholder": "Rechercher un membre, une compétence…"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "join": "Rejoindre ConnectLène",
+    "forgot": "Mot de passe oublié ?",
+    "sendCode": "Recevoir le code",
+    "checkEmail": "Vérifiez vos e-mails",
+    "code": "Code à 6 chiffres",
+    "newPassword": "Nouveau mot de passe",
+    "showPassword": "Afficher le mot de passe",
+    "signup": "S’inscrire"
+  },
+  "brand": {
+    "tagline": "Le réseau sélectif des talents africains",
+    "positioning": "Le talent africain, partout dans le monde",
+    "oneCommunity": "Une seule communauté, sans frontières.",
+    "threeSteps": "Le bouche-à-oreille, en trois gestes",
+    "cta": "Votre réseau vaut plus que votre CV."
+  },
+  "home": {
+    "title": "Qui peut vous aider aujourd’hui ?"
+  },
+  "post": {
+    "request": "Demande",
+    "create": "Publier dans le fil",
+    "requestsList": "Demandes de la communauté",
+    "lookingFor": "Cherche : {skill}",
+    "publish": "Publier",
+    "iKnowSomeone": "Je connais quelqu’un",
+    "iCanHelp": "Je peux aider",
+    "counts": "{replies, plural, one {# réponse} other {# réponses}} · {mentions, plural, one {# mention} other {# mentions}}",
+    "markSolved": "Marquer comme résolu",
+    "solved": "Demande résolue",
+    "thanks": "Envoyer mon merci",
+    "noun": "Publication",
+    "placeholder": "Quoi de neuf ?",
+    "helpful": "Utile",
+    "hide": "Masquer cette publication",
+    "audience": {
+      "label": "Où publier (un ou plusieurs choix)",
+      "network": "Tout le réseau",
+      "circle": "Un cercle"
+    },
+    "published": "Demande publiée"
+  },
+  "mention": {
+    "action": "Mentionner quelqu’un",
+    "noun": "Mention"
+  },
+  "circle": {
+    "noun": "Cercle",
+    "join": "Rejoindre le cercle",
+    "leave": "Quitter le cercle"
+  },
+  "event": {
+    "noun": "Rencontre",
+    "going": "Je participe",
+    "addCalendar": "Ajouter à mon agenda",
+    "upcoming": "Prochains événements",
+    "seeAll": "Voir tous les événements",
+    "register": "S’inscrire à l’événement",
+    "formTitle": "Je m’inscris",
+    "confirm": "Confirmer mon inscription",
+    "confirmed": "Votre inscription est confirmée",
+    "free": "Gratuit",
+    "programme": "Au programme",
+    "organisedBy": "Organisé par",
+    "propose": "Proposer un événement",
+    "share": "Partager l’événement"
+  },
+  "invite": {
+    "sponsor": "Parrain, marraine",
+    "action": "Inviter un proche",
+    "link": "Votre lien personnel",
+    "whatsapp": "Partager sur WhatsApp",
+    "mine": "Mes invitations",
+    "from": "{name} vous invite",
+    "accept": "Accepter l’invitation",
+    "remind": "Relancer",
+    "shareVia": "Partager mon lien"
+  },
+  "cap": {
+    "title": "Cap sur…",
+    "question": "Où mettez-vous le cap ?",
+    "submit": "Mettre le cap",
+    "notifyCity": "Prévenir les membres à {city}",
+    "welcomers": "Ils peuvent vous accueillir à {city}"
+  },
+  "comment": {
+    "noun": "Commentaire",
+    "reply": "Répondre"
+  },
+  "profile": {
+    "available": "Disponible pour aider",
+    "verified": "{gender, select, female {Membre vérifiée} other {Membre vérifié}}",
+    "getVerified": "Devenir membre vérifié",
+    "badgeRequested": "Badge demandé",
+    "experience": "Parcours",
+    "import": "Importer mon parcours",
+    "canHelpWith": "Peut aider sur",
+    "edit": "Modifier mon profil",
+    "view": "Voir le profil",
+    "completion": "Profil complet à {percent} %"
+  },
+  "reco": {
+    "noun": "Recommandation",
+    "action": "Recommander un membre",
+    "private": "Votre recommandation reste privée.",
+    "send": "Envoyer la recommandation"
+  },
+  "message": {
+    "writeTo": "Écrire à {name}",
+    "whatsapp": "Continuer sur WhatsApp",
+    "failed": "Non envoyé · Réessayer",
+    "edit": "Modifier",
+    "edited": "modifié",
+    "copy": "Copier le texte",
+    "deleteForAll": "Supprimer pour tout le monde",
+    "deletedByMe": "Vous avez supprimé ce message",
+    "typing": "{name} écrit…",
+    "read": "Lu",
+    "attach": {
+      "label": "Joindre",
+      "media": "Photo ou vidéo",
+      "camera": "Appareil photo",
+      "document": "Document",
+      "gif": "GIF",
+      "link": "Lien"
+    },
+    "voice": "Message vocal",
+    "transcript": "Transcription disponible"
+  },
+  "network": {
+    "offline": "Pas de connexion. Vos messages partiront dès le retour du réseau."
+  },
+  "notif": {
+    "markAllRead": "Tout marquer comme lu"
+  },
+  "company": {
+    "page": "Page entreprise"
+  },
+  "job": {
+    "interested": "{gender, select, female {Je suis intéressée} other {Je suis intéressé}}",
+    "shareWithMember": "Partager à un membre",
+    "contactsThere": "Mes contacts y travaillent",
+    "international": "Ouvert à l’international",
+    "type": {
+      "permanent": "CDI",
+      "fixedTerm": "CDD",
+      "internship": "Stage"
+    },
+    "mode": {
+      "hybrid": "Hybride",
+      "remote": "Télétravail"
+    }
+  },
+  "settings": {
+    "language": "Langue",
+    "appearance": "Apparence",
+    "visibility": "Visibilité",
+    "inSearch": "Apparaître dans la recherche",
+    "autosave": "Les changements sont enregistrés automatiquement.",
+    "readReceipts": "Confirmations de lecture (« Lu »)",
+    "typing": "« En train d’écrire… »",
+    "onlineStatus": "Mon statut « En ligne »",
+    "whoCanMessage": {
+      "label": "Qui peut m’écrire",
+      "all": "Tous les membres",
+      "circles": "Mes cercles seulement"
+    },
+    "notifPreview": "Aperçu du texte dans la notification"
+  },
+  "theme": {
+    "light": "Clair",
+    "dark": "Sombre",
+    "auto": "Automatique",
+    "autoHint": "Suit votre appareil"
+  },
+  "account": {
+    "delete": "Supprimer mon compte",
+    "keep": "Garder mon compte",
+    "export": "Télécharger mes données"
+  },
+  "report": {
+    "action": "Signaler",
+    "post": "Signaler la publication",
+    "reason": {
+      "harassment": "Harcèlement ou propos blessants",
+      "spam": "Démarchage ou spam",
+      "fake": "Fausse identité",
+      "inappropriate": "Contenu inapproprié",
+      "other": "Autre raison"
+    },
+    "send": "Envoyer le signalement",
+    "thanks": "Merci, c’est noté",
+    "conversation": "Signaler la conversation"
+  },
+  "block": {
+    "action": "Bloquer",
+    "also": "Bloquer aussi cette personne"
+  },
+  "state": {
+    "loading": "Chargement…",
+    "noResults": "Personne pour l’instant",
+    "askCommunity": "Demander à la communauté",
+    "emptyFeed": "Votre fil est encore calme"
+  },
+  "onboarding": {
+    "checklist": "Pour bien démarrer"
+  },
+  "toast": {
+    "postDeleted": "Publication supprimée · Annuler"
+  },
+  "cookies": {
+    "title": "Des cookies, seulement si vous le voulez",
+    "reject": "Tout refuser",
+    "accept": "Tout accepter",
+    "customize": "Personnaliser"
+  },
+  "admin": {
+    "dashboard": "Tableau de bord",
+    "verifications": "Vérifications",
+    "reports": "Signalements",
+    "status": {
+      "toReview": "À examiner",
+      "incomplete": "Incomplet",
+      "urgent": "Urgent",
+      "suspended": "Suspendu",
+      "verified": "Vérifié",
+      "notVerified": "Non vérifié"
+    },
+    "approveBadge": "Valider le badge",
+    "askDetails": "Demander une précision",
+    "decline": "Refuser la demande",
+    "dismiss": "Classer sans suite",
+    "warn": "Avertir",
+    "suspend30": "Suspendre 30 jours",
+    "ban": "Exclure définitivement",
+    "applyDecision": "Appliquer la décision",
+    "grantAccess": "Valider et donner l’accès",
+    "log": "Dernières décisions",
+    "export": "Exporter la liste",
+    "login": {
+      "title": "Espace équipe"
+    },
+    "2fa": "Double vérification",
+    "backupCode": "Utiliser un code de secours"
+  },
+  "access": {
+    "request": "Demander mon accès",
+    "directoryMembersOnly": "L’annuaire est réservé aux membres",
+    "postsMembersOnly": "Les publications sont réservées aux membres",
+    "haveReferral": "Vous avez reçu un lien de parrainage ?",
+    "postsBadge": "Publications réservées aux membres"
+  },
+  "blog": {
+    "latest": "Derniers articles",
+    "read": "Lire le blog",
+    "all": "Tous les articles",
+    "featured": "À la une",
+    "readingTime": "{minutes} min de lecture",
+    "share": "Partager l’article",
+    "newsletter": "Ne manquez aucun article",
+    "subscribe": "Je m’abonne"
+  },
+  "share": {
+    "sms": "SMS",
+    "email": "E-mail",
+    "otherApps": "Autres applis"
+  },
+  "conv": {
+    "markUnread": "Marquer comme non lue",
+    "mute": "Mettre en sourdine",
+    "archive": "Archiver",
+    "deleteForMe": "Supprimer de ma boîte"
+  }
+}

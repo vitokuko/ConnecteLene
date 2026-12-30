@@ -1,0 +1,108 @@
+# Epics de ConnectLène v1, repris de l'Epic map du PRD. L'ordre des tables est l'ordre de build.
+
+[[epic]]
+id = 1
+slug = "epic-acces-et-inscription"
+title = "Accès et inscription"
+description = "Site public, inscription, connexion, accès réservé, invitation reçue, accueil des nouveaux membres, bascule FR/EN."
+covers = ["CAP-1", "E01"]
+okrs = ["OKR-4", "OKR-5"]
+
+[[epic]]
+id = 2
+slug = "epic-demandes"
+title = "Demandes et bouche-à-oreille"
+description = "Publier une demande (réseau, cercles), répondre, mentionner (3 au plus), écrire, marquer résolue, merci privé, fil."
+covers = ["CAP-2", "E02"]
+okrs = ["OKR-1", "OKR-2", "OKR-3"]
+after = [{ epic = 1, needs = "les comptes membres et la navigation" }]
+
+[[epic]]
+id = 3
+slug = "epic-profils-et-verification"
+title = "Profils et vérification"
+description = "Profils, annuaire et recherche, import du parcours, recommandations privées, badge vérifié."
+covers = ["CAP-3", "E03"]
+okrs = ["OKR-4", "OKR-6"]
+after = [{ epic = 1, needs = "les comptes membres" }]
+
+[[epic]]
+id = 4
+slug = "epic-cercles"
+title = "Cercles"
+description = "Cercles, adhésion libre, animateurs, publication épinglée, « Cap sur… », gestion des cercles (B20, B21)."
+covers = ["CAP-4", "E04"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 1, needs = "les comptes membres" }, { epic = 2, needs = "les demandes qui ciblent un cercle" }]
+
+[[epic]]
+id = 5
+slug = "epic-messagerie"
+title = "Messagerie"
+description = "Conversations privées web et app, pièces jointes, réactions, recherche, archivage, signalement et blocage, confidentialité."
+covers = ["CAP-5", "E05"]
+okrs = ["OKR-2"]
+after = [{ epic = 1, needs = "les comptes membres" }]
+
+[[epic]]
+id = 6
+slug = "epic-evenements"
+title = "Événements"
+description = "Page publique, détail, inscription avec ou sans compte, séances, liste d'attente, rappels, « Mes inscriptions », rencontres de cercle validées, back-office B13 à B15."
+covers = ["CAP-6", "E06"]
+okrs = ["OKR-5"]
+after = [{ epic = 1, needs = "les comptes membres et le site public" }]
+
+[[epic]]
+id = 7
+slug = "epic-blog-et-lettre"
+title = "Blog et lettre d'information"
+description = "Blog public FR/EN, article à la une, abonnement avec double opt-in, désabonnement, rédaction et envoi de la lettre (B16 à B19)."
+covers = ["CAP-7", "E07"]
+okrs = ["OKR-5"]
+after = [{ epic = 1, needs = "le site public" }]
+
+[[epic]]
+id = 8
+slug = "epic-parrainage"
+title = "Parrainage"
+description = "Inviter un proche, partage, « Mes invitations », limites, invitations d'équipe, suivi (B22)."
+covers = ["CAP-8", "E08"]
+okrs = ["OKR-5", "OKR-6"]
+after = [{ epic = 1, needs = "l’inscription" }]
+
+[[epic]]
+id = 9
+slug = "epic-entreprises-et-opportunites"
+title = "Entreprises et opportunités"
+description = "Pages entreprise privées, demandes de gestion, offres vérifiées, « Je suis intéressé » (B08, B09)."
+covers = ["CAP-9", "E09"]
+okrs = ["OKR-5"]
+after = [{ epic = 1, needs = "les comptes membres" }, { epic = 3, needs = "les profils" }]
+
+[[epic]]
+id = 10
+slug = "epic-moderation-et-pilotage"
+title = "Modération et pilotage"
+description = "Signalements et décisions, masquage automatique, membres, tableau de bord, journal, équipe et rôles, double vérification, menu groupé, états communs (B01, B04 à B07, B10 à B12, B23, B24)."
+covers = ["CAP-10", "E10"]
+okrs = ["OKR-7"]
+after = [{ epic = 1, needs = "les comptes membres" }]
+
+[[epic]]
+id = 11
+slug = "epic-compte-et-reglages"
+title = "Compte et réglages"
+description = "Réglages, langue, apparence, notifications, confidentialité, suppression de compte en 30 jours, export PDF et JSON."
+covers = ["CAP-1", "E11"]
+okrs = ["OKR-5"]
+after = [{ epic = 1, needs = "les comptes membres" }]
+
+[[epic]]
+id = 12
+slug = "epic-bascule"
+title = "Bascule"
+description = "Arrivée des membres WhatsApp, reprise éventuelle des données du site actuel, redirections, mise en service."
+covers = ["CAP-11", "E12"]
+okrs = ["OKR-4"]
+after = [{ epic = 1, needs = "l’inscription" }, { epic = 8, needs = "les invitations d’équipe" }, { epic = 10, needs = "le back-office et le journal" }]

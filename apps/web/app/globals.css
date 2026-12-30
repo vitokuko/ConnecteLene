@@ -44,6 +44,7 @@ img,
 svg {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 button {
@@ -76,9 +77,11 @@ button {
 
 .container {
   width: 100%;
-  max-width: 1440px;
+  /* 1200 px de contenu, comme les maquettes. */
+  --marge: clamp(var(--espace-20), 5vw, var(--espace-64));
+  max-width: calc(1200px + 2 * var(--marge));
   margin-inline: auto;
-  padding-inline: clamp(var(--espace-20), 5vw, 120px);
+  padding-inline: var(--marge);
 }
 
 .skip-link {
@@ -113,4 +116,10 @@ main:focus {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-20);
 }

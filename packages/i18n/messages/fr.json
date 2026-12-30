@@ -17,7 +17,8 @@
     "about": "À propos",
     "events": "Événements",
     "blog": "Blog",
-    "posts": "Publications"
+    "posts": "Publications",
+    "feed": "Fil"
   },
   "common": {
     "close": "Fermer",
@@ -29,10 +30,13 @@
     "continue": "Continuer",
     "confirm": "Valider",
     "save": "Enregistrer",
-    "done": "Terminé"
+    "done": "Terminé",
+    "retry": "Réessayer"
   },
   "search": {
-    "placeholder": "Rechercher un membre, une compétence…"
+    "placeholder": "Rechercher un membre, une compétence…",
+    "placeholderHome": "Un membre, une compétence, une entreprise",
+    "labelHome": "Rechercher un membre, une compétence ou une entreprise"
   },
   "auth": {
     "login": "Se connecter",
@@ -44,7 +48,57 @@
     "code": "Code à 6 chiffres",
     "newPassword": "Nouveau mot de passe",
     "showPassword": "Afficher le mot de passe",
-    "signup": "S’inscrire"
+    "signup": "S’inscrire",
+    "withLinkedin": "Continuer avec LinkedIn",
+    "withGoogle": "Continuer avec Google",
+    "linkedin": "LinkedIn",
+    "google": "Google",
+    "withEmail": "Utiliser mon e-mail",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "createAccount": "Créer mon compte",
+    "or": "ou",
+    "backToSite": "Retour au site",
+    "signupTitle": "Rejoignez le cercle",
+    "signupLead": "L’accès est immédiat. Le badge « Membre vérifié » arrive après un contrôle de l’équipe.",
+    "signupAppTitle": "Créez votre compte",
+    "signupAppLead": "Avec LinkedIn, votre nom est déjà rempli.",
+    "perks": {
+      "circles": "Cercles par métier, partout dans le monde",
+      "free": "Gratuit, sans publicité"
+    },
+    "terms": "En continuant, vous acceptez la <charter>charte de la communauté</charter> et les <terms>conditions d’utilisation</terms>.",
+    "nightPanel": "Le réseau sélectif des talents africains, partout dans le monde.",
+    "notMemberJoin": "Pas encore membre ? Rejoindre ConnectLène",
+    "loginTitle": "Bon retour !",
+    "linkedinPrefill": "Votre nom est prérempli depuis LinkedIn",
+    "badgeLater": "Badge « Membre vérifié » accordé après contrôle de l’équipe",
+    "welcome": {
+      "title": "Le cercle des talents africains",
+      "body": "Rencontrez, recommandez et avancez ensemble, partout dans le monde."
+    },
+    "haveAccount": "J’ai déjà un compte",
+    "signupEmailTitle": "Créer un compte",
+    "forgotLead": "Indiquez l’e-mail de votre compte. Nous vous envoyons un code à 6 chiffres.",
+    "backToLogin": "Revenir à la connexion",
+    "checkEmailLead": "Code envoyé à {email}. Il reste valable 10 minutes.",
+    "spamHint": "Vous n’avez rien reçu ? Regardez dans les indésirables.",
+    "resendIn": "Nouveau code possible dans {seconds} s",
+    "resend": "Renvoyer le code",
+    "changeEmail": "Changer d’adresse e-mail",
+    "newPasswordTitle": "Choisissez un nouveau mot de passe",
+    "rules": {
+      "title": "Votre mot de passe contient",
+      "length": "8 caractères minimum",
+      "uppercase": "Une lettre majuscule",
+      "digit": "Un chiffre",
+      "done": "fait",
+      "missing": "manquant"
+    },
+    "confirmPassword": "Confirmer le mot de passe",
+    "savePassword": "Enregistrer le mot de passe",
+    "passwordSaved": "Votre mot de passe est enregistré."
   },
   "brand": {
     "tagline": "Le réseau sélectif des talents africains",
@@ -58,9 +112,9 @@
   "home": {
     "title": "Qui peut vous aider aujourd’hui ?",
     "hero": {
-      "title": "Le réseau sélectif des talents africains du monde entier",
-      "lead": "Sur ConnectLène, on trouve la bonne personne par recommandation, pas par annonce. Publiez une demande : la communauté mentionne celle ou celui qui peut vous aider.",
-      "secondary": "Découvrir comment ça marche",
+      "title": "Le réseau sélectif des talents africains",
+      "lead": "Trouvez la bonne personne grâce à ceux qui la connaissent. Une demande publiée, et la communauté vous mentionne les bons profils.",
+      "secondary": "Comment ça marche",
       "socialProof": "{members, number} membres dans {countries, number} pays"
     },
     "figures": {
@@ -70,41 +124,34 @@
       "circles": "{count, plural, one {cercle} other {cercles}}"
     },
     "steps": {
-      "lead": "Une demande ne se perd plus dans un fil de discussion : elle trouve la bonne personne.",
       "ask": {
         "title": "Publiez une demande",
-        "body": "Dans tout le réseau ou dans un cercle : un contact, un conseil, une compétence."
+        "body": "Un expert, un associé, un financement ou des clients. En deux phrases."
       },
       "mention": {
-        "title": "La communauté mentionne",
-        "body": "Un membre qui connaît la bonne personne la mentionne avec @nom."
+        "title": "La communauté vous mentionne",
+        "body": "Les membres qui connaissent la bonne personne la mentionnent sous votre demande. Elle est prévenue."
       },
       "write": {
-        "title": "Écrivez-lui en privé",
-        "body": "Vous échangez en message privé, puis vous remerciez celles et ceux qui ont aidé."
-      }
-    },
-    "values": {
-      "lead": "Des cercles par métier, jamais par ville, qui réunissent les talents sur le continent et dans la diaspora.",
-      "mouth": {
-        "title": "Le bouche-à-oreille, organisé",
-        "body": "Chaque demande est suivie jusqu’à ce qu’elle soit résolue."
-      },
-      "trust": {
-        "title": "La confiance, sans porte fermée",
-        "body": "Chacun peut s’inscrire. Le badge « Membre vérifié », le parrainage et la modération font la solidité du réseau."
-      },
-      "borders": {
-        "title": "Le talent africain, partout",
-        "body": "Dakar, Paris, Dublin ou ailleurs : une seule communauté, organisée par métier."
+        "title": "Écrivez, rencontrez-vous",
+        "body": "Vous choisissez qui contacter. Un message, un appel, puis un café à Dakar, Paris ou Montréal."
       }
     },
     "testimonials": {
-      "title": "Ils et elles en parlent",
-      "anonymous": "Nom masqué pour protéger la vie privée du membre"
+      "title": "Une mention a suffi",
+      "anonymous": "Nom masqué pour protéger la vie privée du membre",
+      "eyebrow": "Ils l’ont vécu"
     },
     "cta": {
-      "body": "L’inscription est ouverte à tous. Votre badge vérifié viendra des membres qui vous recommandent."
+      "body": "Rejoignez ConnectLène : l’accès est immédiat, le badge vérifié vient ensuite."
+    },
+    "why": {
+      "eyebrow": "Pourquoi ConnectLène",
+      "countries": "Chaque cercle réunit des talents de tous les pays.",
+      "recommend": "On trouve par recommandation, pas par annonce.",
+      "badge": "Badge « Membre vérifié » après contrôle de l’équipe.",
+      "circle": "Finance",
+      "circleHint": "Un cercle métier, dans tous les pays"
     }
   },
   "post": {
@@ -153,7 +200,9 @@
     "programme": "Au programme",
     "organisedBy": "Organisé par",
     "propose": "Proposer un événement",
-    "share": "Partager l’événement"
+    "share": "Partager l’événement",
+    "eyebrow": "Agenda",
+    "lead": "Ouverts à tous. Inscrivez-vous en ligne, membre ou non."
   },
   "invite": {
     "sponsor": "Parrain, marraine",
@@ -293,7 +342,44 @@
     "emptyFeed": "Votre fil est encore calme"
   },
   "onboarding": {
-    "checklist": "Pour bien démarrer"
+    "checklist": "Pour bien démarrer",
+    "stepOf": "Étape {step} sur {total}",
+    "missing": "Remplissez « {field} » pour continuer.",
+    "optional": "Facultatif",
+    "step1": {
+      "title": "Présentez-vous",
+      "fullName": "Nom complet",
+      "fullNameHint": "Affiché sur votre carte.",
+      "profession": "Métier",
+      "professionHint": "Ex. : ingénieur, juriste, designer…"
+    },
+    "step2": {
+      "title": "Où vivez-vous ?",
+      "lead": "Votre ville est visible de la communauté.",
+      "country": "Pays",
+      "countryHint": "Votre pays de résidence actuel.",
+      "city": "Ville",
+      "cityHint": "Visible de toute la communauté."
+    },
+    "step3": {
+      "title": "Que cherchez-vous ?",
+      "lead": "Choisissez autant de réponses que vous voulez.",
+      "count": "{count} choix",
+      "options": {
+        "partner": "Un associé",
+        "experts": "Des experts",
+        "clients": "Des clients",
+        "opportunities": "Des opportunités",
+        "newCity": "Cap sur une nouvelle ville"
+      }
+    },
+    "step4": {
+      "title": "Choisissez vos cercles",
+      "lead": "Chaque cercle réunit des talents de tous les pays autour d’un métier.",
+      "continue": "Continuer · {count, plural, =0 {aucun choisi} one {# choisi} other {# choisis}}",
+      "missing": "Choisissez au moins un cercle pour continuer.",
+      "selected": "Choisi"
+    }
   },
   "toast": {
     "postDeleted": "Publication supprimée · Annuler"
@@ -351,7 +437,19 @@
     "directoryMembersOnly": "L’annuaire est réservé aux membres",
     "postsMembersOnly": "Les publications sont réservées aux membres",
     "haveReferral": "Vous avez reçu un lien de parrainage ?",
-    "postsBadge": "Publications réservées aux membres"
+    "postsBadge": "Publications réservées aux membres",
+    "profileMembersOnly": "Les profils sont réservés aux membres",
+    "companyMembersOnly": "Les pages entreprise sont réservées aux membres",
+    "opportunityMembersOnly": "Les opportunités sont réservées aux membres",
+    "circleMembersOnly": "Les cercles sont réservés aux membres",
+    "feedMembersOnly": "Le fil est réservé aux membres",
+    "membersOnly": "Cette page est réservée aux membres",
+    "body": "Pour protéger nos membres, leurs profils, leurs entreprises et leurs opportunités ne sont visibles qu’une fois connecté.",
+    "postsBody": "Le fil d’actualité, les demandes et les échanges de la communauté ne sont visibles qu’une fois connecté.",
+    "referralBody": "Ouvrez le lien reçu : il vous fait rejoindre ConnectLène avec la personne qui vous a invité.",
+    "directoryHeader": "Annuaire des membres",
+    "postsHeader": "Publications de la communauté",
+    "membersHeader": "Espace membres"
   },
   "blog": {
     "latest": "Derniers articles",
@@ -388,7 +486,11 @@
     "skipToContent": "Aller au contenu",
     "mainNav": "Menu principal",
     "footerNav": "Pied de page",
-    "languageSwitch": "Langue du site"
+    "languageSwitch": "Langue du site",
+    "memberNav": "Menu de l’espace membre",
+    "tabBar": "Navigation principale",
+    "accountMenu": "Mon compte",
+    "progress": "Progression de l’accueil"
   },
   "meta": {
     "home": {
@@ -420,162 +522,143 @@
     }
   },
   "about": {
-    "title": "Un réseau né du bouche-à-oreille",
-    "lead": "ConnectLène réunit les talents africains, sur le continent et dans la diaspora, pour qu’ils se trouvent, se recommandent et s’entraident.",
-    "mission": {
-      "title": "Notre mission",
-      "body1": "Les talents africains sont dispersés et peu visibles les uns pour les autres. Trouver la bonne personne dépend trop souvent du réseau que l’on a déjà.",
-      "body2": "ConnectLène change cela : chaque membre peut demander, et la communauté répond en recommandant la bonne personne."
-    },
+    "title": "Une seule communauté, sans frontières.",
+    "lead": "ConnectLène réunit le talent africain du monde entier, de Dakar à Montréal, autour d’une idée simple : se recommander entre pairs.",
     "history": {
-      "title": "Notre histoire",
+      "title": "Notre parcours",
       "y2024": {
         "year": "2024",
-        "text": "Des talents sénégalais, au Sénégal, en France et en Irlande, commencent à s’entraider dans un groupe WhatsApp."
+        "text": "Une poignée d’ingénieurs et d’entrepreneurs veut faire circuler les recommandations au-delà des groupes WhatsApp.",
+        "title": "L’idée naît à Dakar"
       },
       "y2025": {
         "year": "2025",
-        "text": "Le groupe grandit. Les messages s’y perdent et les compétences y restent introuvables : l’idée d’un vrai réseau prend forme."
+        "text": "Tech, Finance et Santé ouvrent leurs portes. Les premières demandes trouvent preneur en quelques heures.",
+        "title": "Les premiers cercles"
       },
       "y2026": {
         "year": "2026",
-        "text": "ConnectLène se lance. Rejoindre est ouvert à tous ; on s’y trouve par recommandation."
+        "text": "La communauté s’ouvre à tous les pays. Rejoindre est ouvert à tous ; on s’y trouve par recommandation.",
+        "title": "Le talent africain du monde entier"
       }
     },
     "values": {
       "title": "Ce qui nous guide",
-      "help": {
-        "title": "L’entraide d’abord",
-        "body": "On vient pour demander et pour aider, tour à tour."
-      },
       "trust": {
-        "title": "La confiance",
-        "body": "Badge vérifié, parrainage et modération : on sait à qui l’on parle."
+        "title": "Confiance",
+        "body": "Des profils vérifiés et des recommandations signées. Chacun sait à qui il parle."
       },
-      "borders": {
-        "title": "Sans frontières",
-        "body": "Des cercles par métier, jamais par ville : une seule communauté."
+      "teranga": {
+        "title": "Teranga",
+        "body": "Accueillir chacun comme un membre de la famille. On répond, on oriente, on présente."
       },
-      "discretion": {
-        "title": "La discrétion",
-        "body": "Les profils et les échanges restent entre membres. Les recommandations sont privées."
+      "sharing": {
+        "title": "Transmission",
+        "body": "Les plus expérimentés parrainent les nouveaux. Le savoir circule dans les deux sens."
       }
     },
     "cta": {
-      "title": "Rejoignez la communauté",
-      "body": "Créez votre profil en quelques minutes et publiez votre première demande."
+      "title": "Envie d’écrire la suite avec nous ?"
+    },
+    "origin": {
+      "eyebrow": "D’où vient ConnectLène",
+      "title": "Tout est parti d’un constat",
+      "body1": "Les talents africains sont partout : à Dakar, Paris, Montréal, Lagos ou Dubaï. Pourtant, quand on cherche un expert, un associé ou un simple conseil, on finit souvent par chercher seul.",
+      "body2": "ConnectLène est né à Dakar pour changer cela. Un réseau où l’on se recommande entre pairs, où chaque demande trouve une réponse grâce à la communauté, quels que soient le métier et le pays."
     }
   },
   "how": {
-    "title": "Trouver la bonne personne, par recommandation",
-    "lead": "ConnectLène organise le bouche-à-oreille : vous demandez, la communauté vous oriente, vous échangez en privé.",
+    "title": "Le bouche-à-oreille, en mieux",
+    "lead": "ConnectLène réunit le talent africain du monde entier. On s’y trouve par recommandation, pas par annonce.",
     "steps": {
-      "title": "En quatre temps",
       "ask": {
         "title": "Publiez une demande",
-        "body": "Dans tout le réseau, dans un ou plusieurs cercles, ou les deux. Dites simplement ce que vous cherchez."
+        "body": "Un expert, un associé, un financement ou des clients. En deux phrases."
       },
       "mention": {
-        "title": "La communauté mentionne",
-        "body": "Un membre qui connaît la bonne personne la mentionne avec @nom. Elle est prévenue tout de suite."
+        "title": "La communauté vous mentionne",
+        "body": "Ceux qui connaissent la bonne personne la mentionnent avec « @ ». Elle est prévenue, et vous choisissez qui contacter."
       },
-      "write": {
-        "title": "Écrivez en privé",
-        "body": "Vous écrivez à la personne mentionnée. La conversation rappelle la demande d’origine."
+      "join": {
+        "title": "Rejoignez le cercle",
+        "body": "Inscription en une minute avec LinkedIn, Google ou votre e-mail. L’accès est immédiat ; le badge « Membre vérifié » arrive après un contrôle de l’équipe."
       },
-      "solved": {
-        "title": "Demande résolue",
-        "body": "Vous marquez la demande comme résolue et envoyez un merci privé à celles et ceux qui ont aidé."
+      "meet": {
+        "title": "Rencontrez-vous",
+        "body": "Dans les cercles par métier, aux rencontres, ou avec « Cap sur… » quand vous arrivez dans une nouvelle ville."
       }
-    },
-    "trust": {
-      "title": "Une communauté de confiance",
-      "verified": {
-        "title": "Le badge « Membre vérifié »",
-        "body": "Accordé par l’équipe après des recommandations de membres vérifiés."
-      },
-      "sponsor": {
-        "title": "Le parrainage",
-        "body": "Un membre invite un proche avec un lien personnel et devient son garant."
-      },
-      "moderation": {
-        "title": "La modération",
-        "body": "Chacun peut signaler un contenu ; l’équipe tranche en 48 h au plus."
-      }
-    },
-    "circles": {
-      "title": "Les cercles",
-      "body": "Les cercles réunissent les membres par domaine d’activité, sans frontières géographiques. On y publie, on s’y retrouve, on y organise des rencontres."
     },
     "faq": {
       "title": "Questions fréquentes",
       "free": {
-        "q": "ConnectLène est-il gratuit ?",
+        "q": "Est-ce gratuit ?",
         "a": "Oui. L’inscription et l’espace membre sont gratuits."
       },
       "verified": {
-        "q": "Comment obtenir le badge « Membre vérifié » ?",
-        "a": "Demandez-le depuis votre profil. Après deux recommandations de membres vérifiés, l’équipe contrôle votre profil et accorde le badge."
+        "q": "À quoi sert le badge « Membre vérifié » ?",
+        "a": "Il montre que l’équipe a contrôlé votre profil. Demandez-le depuis votre profil, après deux recommandations de membres vérifiés."
       },
       "mentions": {
-        "q": "À quoi sert une mention ?",
+        "q": "Comment fonctionnent les mentions ?",
         "a": "Quand vous connaissez la personne qui peut répondre à une demande, vous la mentionnez avec @nom, trois fois au plus par réponse. Elle est prévenue, et l’auteur de la demande peut lui écrire."
       },
       "profile": {
         "q": "Qui voit mon profil ?",
         "a": "Seuls les membres connectés. Un visiteur du site ne voit aucun profil, aucun nom ni aucune publication."
       },
-      "invite": {
-        "q": "Comment inviter un proche ?",
-        "a": "Depuis votre espace membre, « Inviter un proche » vous donne un lien personnel à partager sur WhatsApp, par SMS ou par e-mail. Vous devenez son parrain ou sa marraine."
+      "who": {
+        "q": "Qui peut rejoindre ConnectLène ?",
+        "a": "Les professionnels africains ou d’origine africaine, où qu’ils vivent. L’accès est immédiat, la vérification vient ensuite."
       }
     },
     "cta": {
-      "title": "Prêt à demander, prêt à aider ?",
-      "body": "Rejoignez ConnectLène et publiez votre première demande."
+      "title": "Prêt à rejoindre le cercle ?"
     }
   },
   "charter": {
     "title": "Charte de la communauté",
-    "lead": "ConnectLène repose sur la confiance. Ces règles valent pour chaque membre, sur le site et dans l’application.",
+    "lead": "Six règles simples pour que chacun s’y sente bien. En rejoignant ConnectLène, vous vous engagez à les respecter.",
     "rules": {
-      "title": "Nos règles",
-      "respect": {
-        "title": "Respectez chaque membre",
-        "body": "Pas de propos blessants, de harcèlement ni de discrimination. On peut être en désaccord, poliment."
-      },
-      "help": {
-        "title": "Demandez, aidez",
-        "body": "Publiez de vraies demandes et mentionnez quelqu’un seulement si vous pensez qu’il ou elle peut aider."
-      },
-      "identity": {
-        "title": "Soyez vous-même",
-        "body": "Inscrivez-vous sous votre vraie identité, avec un parcours exact."
-      },
-      "privacy": {
-        "title": "Gardez ce qui est privé",
-        "body": "Ne partagez pas hors de ConnectLène un message, un profil ou une recommandation sans l’accord de la personne."
-      },
       "noSpam": {
-        "title": "Pas de démarchage",
-        "body": "Pas de publicité non sollicitée, de spam ni de chaîne de messages."
+        "title": "Entraide, pas démarchage",
+        "body": "Les demandes et les publications servent à s’entraider. Pas de vente forcée, pas de messages envoyés en masse, pas de liens promotionnels répétés."
       },
       "report": {
-        "title": "Signalez",
-        "body": "Un contenu vous choque ? Signalez-le : l’équipe le regarde."
+        "title": "Signaler plutôt que répondre",
+        "body": "Un contenu vous dérange ? Utilisez « Signaler » sur la publication ou le profil. L’équipe examine chaque signalement sous 48 h.",
+        "item1": "1er manquement : un rappel de la charte.",
+        "item2": "2e manquement : suspension de 30 jours.",
+        "item3": "Manquement grave : exclusion définitive, validée par un administrateur."
+      },
+      "kindness": {
+        "title": "Bienveillance d’abord",
+        "body": "On s’adresse à chacun comme on aimerait qu’on s’adresse à nous. Critiquer une idée, oui ; viser une personne, jamais."
+      },
+      "sincerity": {
+        "title": "Recommander avec sincérité",
+        "body": "Ne mentionnez quelqu’un que si vous connaissez son travail. Une recommandation engage votre nom autant que le sien.",
+        "item1": "Mentionnez au plus 3 personnes par commentaire.",
+        "item2": "Dites en une phrase pourquoi vous les recommandez.",
+        "item3": "La personne mentionnée reste libre de répondre ou non."
+      },
+      "circle": {
+        "title": "Ce qui se dit dans un cercle",
+        "body": "Ce qui se dit dans un cercle reste dans le cercle. Ne partagez pas une conversation ou une capture d’écran sans l’accord des personnes concernées."
+      },
+      "profile": {
+        "title": "Un profil fidèle",
+        "body": "Votre nom, votre parcours et vos compétences doivent être les vôtres. Le badge « Membre vérifié » peut être retiré en cas d’abus."
       }
     },
-    "moderation": {
-      "title": "Comment nous modérons",
-      "body1": "Les publications paraissent tout de suite. Chaque membre peut signaler un contenu ; au troisième signalement, il est masqué en attendant la décision de l’équipe.",
-      "body2": "L’équipe traite chaque signalement en 48 h au plus. Selon la gravité : avertissement, suspension de 30 jours ou exclusion définitive, validée par un administrateur."
-    }
+    "eyebrow": "Communauté",
+    "question": "Une question sur la charte ?"
   },
   "legal": {
     "tabs": "Documents juridiques",
     "toc": "Sommaire",
     "updated": "Mise à jour le 30 décembre 2026",
-    "contact": "Une question ? Écrivez-nous à <mail>{email}</mail>."
+    "eyebrow": "Informations légales",
+    "question": "Une question sur vos données ?"
   },
   "privacy": {
     "title": "Politique de confidentialité",
@@ -655,15 +738,14 @@
   },
   "notFound": {
     "code": "Erreur 404",
-    "title": "Cette page est introuvable",
-    "body": "L’adresse est peut-être mal écrite, ou la page n’existe plus.",
-    "home": "Retour à l’accueil",
+    "title": "Ce chemin ne mène nulle part",
+    "body": "La page a peut-être changé d’adresse, ou elle n’existe plus. Reprenons la route ensemble.",
+    "home": "Revenir à l’accueil",
     "explore": "Ou explorez"
   },
   "footer": {
     "navTitle": "Navigation",
     "followTitle": "Nous suivre",
-    "infoTitle": "À savoir",
     "social": {
       "linkedin": "LinkedIn",
       "facebook": "Facebook",
@@ -672,7 +754,53 @@
     },
     "contact": "Nous écrire",
     "email": "contact@connectlene.com",
-    "copyright": "© {year} ConnectLène",
-    "manageCookies": "Gérer les cookies"
+    "copyright": "ConnectLène © {year} — Tous droits réservés",
+    "manageCookies": "Gérer les cookies",
+    "pitch": "Le réseau des talents africains du monde entier. Là où les connexions deviennent des opportunités.",
+    "memberTitle": "Espace membre",
+    "contactTitle": "Contact",
+    "faq": "Questions fréquentes"
+  },
+  "errors": {
+    "invalidCredentials": "E-mail ou mot de passe incorrect.",
+    "emailTaken": "Un compte existe déjà avec cet e-mail.",
+    "emailInvalid": "Saisissez une adresse e-mail valide.",
+    "passwordWeak": "Le mot de passe ne respecte pas encore toutes les règles.",
+    "passwordRequired": "Saisissez votre mot de passe.",
+    "codeInvalid": "Ce code est faux ou a expiré.",
+    "codeFormat": "Saisissez les 6 chiffres du code.",
+    "passwordMismatch": "Les deux mots de passe ne sont pas identiques.",
+    "provider": "La connexion avec ce service n’a pas abouti. Réessayez ou utilisez votre e-mail.",
+    "generic": "Une erreur est survenue. Réessayez.",
+    "unauthenticated": "Votre session a expiré. Connectez-vous à nouveau.",
+    "invalidInput": "Certaines informations ne sont pas valides.",
+    "stepLocked": "Terminez d’abord l’étape précédente.",
+    "unknownCircle": "Ce cercle n’existe pas.",
+    "rateLimited": "Patientez un instant avant de réessayer.",
+    "errorPrefix": "Erreur :"
+  },
+  "member": {
+    "greeting": "Bonjour {name}",
+    "greetingNoName": "Bonjour",
+    "checklistProgress": "{done, plural, one {# étape} other {# étapes}} sur {total}",
+    "checklist": {
+      "profile": "Compléter mon profil",
+      "circles": "Rejoindre 2 cercles",
+      "circlesHint": "Pour voir les demandes de votre métier",
+      "invite": "Inviter un proche",
+      "inviteHint": "ConnectLène grandit par recommandation",
+      "done": "Fait",
+      "todo": "À faire"
+    },
+    "emptyFeedBody": "Les demandes et publications de vos cercles apparaîtront ici.",
+    "comingSoon": "Bientôt disponible",
+    "comingSoonBody": "Cette partie de ConnectLène arrive bientôt. Merci de votre patience.",
+    "pages": {
+      "memberProfile": "Profil d’un membre",
+      "company": "Page entreprise",
+      "opportunity": "Opportunité",
+      "circle": "Cercle",
+      "post": "Publication"
+    }
   }
 }

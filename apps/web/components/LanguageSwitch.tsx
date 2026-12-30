@@ -24,7 +24,8 @@ export function LanguageSwitch({ size = 'medium', onChange }: { size?: 'medium' 
     document.cookie = `${LOCALE_COOKIE}=${next}; Path=/; Max-Age=${LOCALE_COOKIE_MAX_AGE}; SameSite=Lax`;
     onChange?.();
     if (next === current) return;
-    startTransition(() => router.replace(pathname, { locale: next, scroll: false }));
+    // Les paramètres suivent, dont `next` : la page demandée ne se perd pas en changeant de langue (INV-3).
+    startTransition(() => router.replace(`${pathname}${window.location.search}`, { locale: next, scroll: false }));
   }
 
   function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {

@@ -1,0 +1,17 @@
+{
+  "cli": {
+    "version": ">=28.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "environment": "preview",
+      "node": "26.15.1",
+      "pnpm": "9.15.2",
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}

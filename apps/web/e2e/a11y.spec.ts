@@ -1,9 +1,17 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
-import { DESKTOP, dismissConsent, MOBILE, PUBLIC_PAGES } from './helpers';
+import { createMember, PASSWORD } from './db';
+import { DESKTOP, dismissConsent, logIn, MOBILE, PUBLIC_PAGES, RESERVED_PAGES } from './helpers';
 
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'];
-const PAGES = [...PUBLIC_PAGES.map((p) => p.path), '/nexiste-pas', '/en', '/en/comment-ca-marche'];
+const PAGES = [
+  ...PUBLIC_PAGES.map((p) => p.path),
+  ...RESERVED_PAGES.map((p) => p.path),
+  '/adhesion',
+  '/connexion',
+  '/mot-de-passe-oublie',
+  '/nexiste-pas', '/en', '/en/comment-ca-marche',
+];
 
 async function audit(page: import('@playwright/test').Page) {
   const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
@@ -39,6 +47,33 @@ for (const [label, viewport] of [['1440', DESKTOP], ['390', MOBILE]] as const) {
         await audit(page);
       });
     }
+
+    test('INV-12 inscription par e-mail, erreurs, 4 étapes et espace membre', async ({ page, context, baseURL }) => {
+      test.setTimeout(90_000);
+      await dismissConsent(context, baseURL!);
+      await page.goto('/adhesion');
+      await page.getByRole('button', { name: 'Utiliser mon e-mail' }).click();
+      await page.getByRole('button', { name: 'Créer mon compte' }).click();
+      await expect(page.locator('[aria-invalid="true"]')).toHaveCount(2);
+      await audit(page);
+
+      const member = await createMember({ step: 4 });
+      await page.goto('/connexion');
+      await logIn(page, member.email, PASSWORD);
+      await expect(page).toHaveURL(/bienvenue\/4/);
+      for (const step of [1, 2, 3, 4]) {
+        await page.goto(`/bienvenue/${step}`);
+        await audit(page);
+      }
+      await page.getByLabel('Finance').check();
+      await page.getByRole('main').getByRole('button', { name: /^Continuer/ }).click();
+      await expect(page).toHaveURL(/\/fil$/);
+      for (const path of ['/fil', '/annuaire']) {
+        await page.goto(path);
+        await audit(page);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+      }
+    });
 
     test('INV-12 cibles d’au moins 44 px et focus visible de 3 px', async ({ page, context, baseURL }) => {
       await dismissConsent(context, baseURL!);

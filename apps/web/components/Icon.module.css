@@ -1,0 +1,14 @@
+.icon {
+  display: inline-block;
+  flex: none;
+  width: var(--taille);
+  height: var(--taille);
+  background: currentColor;
+  mask: var(--icone) center / contain no-repeat;
+}
+
+@media (forced-colors: active) {
+  .icon {
+    background: CanvasText;
+  }
+}

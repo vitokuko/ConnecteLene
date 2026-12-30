@@ -2,8 +2,8 @@
 
 import { useEffect, useId, useRef, type KeyboardEvent } from 'react';
 import { useTranslations } from 'next-intl';
-import { routes } from '@/lib/site';
 import { ButtonLink } from './Button';
+import { Icon } from './Icon';
 import { LanguageSwitch } from './LanguageSwitch';
 import { Logo } from './Logo';
 import { NavLinks } from './NavLinks';
@@ -15,7 +15,7 @@ const FOCUSABLE = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1
  * Menu M04 : dialogue plein écran (`<dialog>` modal). Échap ferme, le focus reste dans
  * le menu, et revient au bouton « Menu » à la fermeture (géré par SiteHeader).
  */
-export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function MobileMenu({ open, onClose, login, join }: { open: boolean; onClose: () => void; login: string; join: string }) {
   const t = useTranslations();
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -61,25 +61,25 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
         <div className={styles.top}>
           <Logo onClick={onClose} />
           <button type="button" className={styles.close} onClick={onClose}>
-            <span aria-hidden="true" className={styles.closeIcon} />
+            <Icon name="fermer" />
             {t('common.close')}
           </button>
         </div>
-        <h2 id={titleId} className={`texte-libelle ${styles.title}`}>
+        <h2 id={titleId} className="sr-only">
           {t('nav.menu')}
         </h2>
         <nav aria-label={t('a11y.mainNav')}>
-          <NavLinks className={styles.list} linkClassName={styles.link} onNavigate={onClose} />
+          <NavLinks className={styles.list} linkClassName={styles.link} withIcons onNavigate={onClose} />
         </nav>
         <div className={styles.language}>
-          <span>{t('settings.language')}</span>
+          <span className="texte-libelle">{t('settings.language')}</span>
           <LanguageSwitch size="large" onChange={onClose} />
         </div>
         <div className={styles.actions}>
-          <ButtonLink href={routes.join} fullWidth onClick={onClose}>
+          <ButtonLink href={join} icon="fleche-droite" fullWidth onClick={onClose}>
             {t('auth.join')}
           </ButtonLink>
-          <ButtonLink href={routes.login} variant="secondary" fullWidth onClick={onClose}>
+          <ButtonLink href={login} variant="secondary" icon="profil" fullWidth onClick={onClose}>
             {t('auth.login')}
           </ButtonLink>
         </div>

@@ -1,7 +1,10 @@
+import { WELCOME_PATH } from '@connectlene/core';
+import type { IconName } from '@/components/Icon';
+
 /**
  * Routes et liens du site public. Les clés sont des chemins de `packages/i18n`.
- * Annuaire, Événements, Blog, Se connecter et Rejoindre pointent vers leurs routes futures,
- * qui renvoient la 404 tant que leur story n'est pas livrée (story 1.2, E06, E07).
+ * Événements (visiteur) et Blog pointent vers leurs routes futures, qui renvoient la 404
+ * tant que leur story n'est pas livrée (E06, E07).
  */
 export const routes = {
   home: '/',
@@ -15,16 +18,31 @@ export const routes = {
   blog: '/blog',
   login: '/connexion',
   join: '/adhesion',
+  forgot: '/mot-de-passe-oublie',
+  welcome: WELCOME_PATH,
+  feed: '/fil',
+  circles: '/cercles',
+  messages: '/messages',
+  invite: '/inviter',
 } as const;
 
 /** Menu public validé (décision client n° 1) ; le pied de page reprend la même liste (E01-REQ-32). */
 export const publicNav = [
-  { href: routes.home, labelKey: 'nav.home' },
-  { href: routes.about, labelKey: 'nav.about' },
-  { href: routes.directory, labelKey: 'nav.directory' },
-  { href: routes.events, labelKey: 'nav.events' },
-  { href: routes.blog, labelKey: 'nav.blog' },
-] as const;
+  { href: routes.home, labelKey: 'nav.home', icon: 'accueil' },
+  { href: routes.about, labelKey: 'nav.about', icon: 'globe' },
+  { href: routes.directory, labelKey: 'nav.directory', icon: 'profil' },
+  { href: routes.events, labelKey: 'nav.events', icon: 'calendrier' },
+  { href: routes.blog, labelKey: 'nav.blog', icon: 'messages' },
+] as const satisfies readonly { icon: IconName; [key: string]: string }[];
+
+/** Menu de l'espace membre web (D-02, E01-REQ-27). */
+export const memberNav = [
+  { href: routes.feed, labelKey: 'nav.feed', icon: 'accueil' },
+  { href: routes.circles, labelKey: 'nav.circles', icon: 'cercles' },
+  { href: routes.directory, labelKey: 'nav.directory', icon: 'profil' },
+  { href: routes.events, labelKey: 'nav.events', icon: 'calendrier' },
+  { href: routes.messages, labelKey: 'nav.messages', icon: 'messages' },
+] as const satisfies readonly { icon: IconName; [key: string]: string }[];
 
 export const infoNav = [
   { href: routes.howItWorks, labelKey: 'nav.howItWorks' },

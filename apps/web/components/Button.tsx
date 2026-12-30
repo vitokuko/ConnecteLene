@@ -1,37 +1,38 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { Link } from '@/i18n/navigation';
+import { Icon, type IconName } from './Icon';
 import styles from './Button.module.css';
-
-type Variant = 'primary' | 'secondary' | 'text';
-type Size = 'large' | 'medium';
 
 type Common = {
   children: ReactNode;
-  variant?: Variant;
-  size?: Size;
-  onNight?: boolean;
+  variant?: 'primary' | 'secondary' | 'text';
+  size?: 'large' | 'medium';
+  icon?: IconName;
   fullWidth?: boolean;
   className?: string;
 };
 
-function classes({ variant = 'primary', size = 'large', onNight, fullWidth, className }: Omit<Common, 'children'>) {
-  return [
-    styles.button,
-    styles[variant],
-    size === 'medium' ? styles.medium : '',
-    onNight ? styles.onNight : '',
-    fullWidth ? styles.full : '',
-    className ?? '',
-  ]
+function classes({ variant = 'primary', size = 'large', fullWidth, className }: Omit<Common, 'children' | 'icon'>) {
+  return [styles.button, styles[variant], size === 'medium' ? styles.medium : '', fullWidth ? styles.full : '', className ?? '']
     .filter(Boolean)
     .join(' ');
 }
 
-/** Bouton du design system (Principal, Secondaire, Texte × Grand/Moyen) rendu comme un lien interne. */
-export function ButtonLink({ href, onClick, ...rest }: Common & { href: string; onClick?: () => void }) {
-  return (
+/** Bouton du design system (Principal, Secondaire, Texte × Grand/Moyen) rendu comme un lien. */
+export function ButtonLink({ href, onClick, icon, children, ...rest }: Common & { href: string; onClick?: () => void }) {
+  const content = (
+    <>
+      {icon ? <Icon name={icon} /> : null}
+      {children}
+    </>
+  );
+  return href.startsWith('mailto:') ? (
+    <a href={href} className={classes(rest)}>
+      {content}
+    </a>
+  ) : (
     <Link href={href} onClick={onClick} className={classes(rest)}>
-      {rest.children}
+      {content}
     </Link>
   );
 }
@@ -40,7 +41,7 @@ export function ButtonLink({ href, onClick, ...rest }: Common & { href: string; 
 export function Button({
   variant,
   size,
-  onNight,
+  icon,
   fullWidth,
   className,
   children,
@@ -48,7 +49,8 @@ export function Button({
   ...props
 }: Common & ButtonHTMLAttributes<HTMLButtonElement>) {
   return (
-    <button type={type} className={classes({ variant, size, onNight, fullWidth, className })} {...props}>
+    <button type={type} className={classes({ variant, size, fullWidth, className })} {...props}>
+      {icon ? <Icon name={icon} /> : null}
       {children}
     </button>
   );

@@ -1,5 +1,6 @@
 import styles from './ManjakFrieze.module.css';
 
-export function ManjakFrieze({ thin = false }: { thin?: boolean }) {
-  return <div aria-hidden="true" className={`${styles.frieze} ${thin ? styles.thin : ''}`} />;
+/** Frise « manjak » (Figma 9:136), signature de Teranga. Purement décorative. */
+export function ManjakFrieze() {
+  return <div aria-hidden="true" className={styles.frieze} />;
 }

@@ -1,23 +1,25 @@
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { CONTACT_EMAIL, routes } from '@/lib/site';
+import { ButtonLink } from './Button';
 import { PageHero } from './PageHero';
+import { Toc } from './Toc';
 import styles from './LegalLayout.module.css';
 
-export type LegalSection = { id: string; title: string; body: string };
+export type LegalSection = { id: string; title: string; body: string; items?: string[] };
 
-/** Mise en page des textes légaux W13 / W13b : onglets Confidentialité / Conditions, sommaire, article. */
-export function LegalLayout({
-  current,
-  title,
-  lead,
-  sections,
-}: {
-  current: 'privacy' | 'terms';
+type Props = {
   title: string;
   lead: string;
   sections: LegalSection[];
-}) {
+  /** Onglets Confidentialité / Conditions (W13, W13b). Absents de la charte (W12). */
+  current?: 'privacy' | 'terms';
+  eyebrow?: string;
+  question?: string;
+};
+
+/** Textes longs W12, W13 et W13b : sommaire à gauche, article, puis « Nous écrire ». */
+export function LegalLayout({ current, eyebrow, title, lead, question, sections }: Props) {
   const t = useTranslations();
   const tabs = [
     { key: 'privacy', href: routes.privacy, label: t('nav.privacy') },
@@ -26,34 +28,31 @@ export function LegalLayout({
 
   return (
     <>
-      <PageHero eyebrow={t('legal.updated')} title={title} lead={lead}>
-        <nav aria-label={t('legal.tabs')}>
-          <ul className={styles.tabs}>
-            {tabs.map((tab) => (
-              <li key={tab.key}>
-                <Link href={tab.href} className={styles.tab} aria-current={tab.key === current ? 'page' : undefined}>
-                  {tab.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      </PageHero>
+      <div className={current ? styles.withTabs : undefined}>
+        <PageHero eyebrow={eyebrow ?? t('legal.eyebrow')} title={title} lead={lead}>
+          <p className={styles.updated}>{t('legal.updated')}</p>
+          {current ? (
+            <nav aria-label={t('legal.tabs')}>
+              <ul className={styles.tabs}>
+                {tabs.map((tab) => (
+                  <li key={tab.key}>
+                    <Link href={tab.href} className={styles.tab} aria-current={tab.key === current ? 'page' : undefined}>
+                      {tab.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
+        </PageHero>
+      </div>
 
       <div className={`container ${styles.layout}`}>
         <nav aria-labelledby="toc-title" className={styles.toc}>
-          <h2 id="toc-title" className="texte-libelle">
+          <h2 id="toc-title" className={`texte-libelle ${styles.tocTitle}`}>
             {t('legal.toc')}
           </h2>
-          <ol className={styles.tocList}>
-            {sections.map((s) => (
-              <li key={s.id}>
-                <a href={`#${s.id}`} className={styles.tocLink}>
-                  {s.title}
-                </a>
-              </li>
-            ))}
-          </ol>
+          <Toc items={sections.map(({ id, title: label }) => ({ id, title: label }))} />
         </nav>
 
         <article className={styles.article}>
@@ -63,14 +62,24 @@ export function LegalLayout({
                 {s.title}
               </h2>
               <p className={styles.sectionBody}>{s.body}</p>
+              {s.items ? (
+                <ul className={styles.items}>
+                  {s.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ) : null}
             </section>
           ))}
-          <p className={styles.contact}>
-            {t.rich('legal.contact', {
-              email: CONTACT_EMAIL,
-              mail: (chunks) => <a href={`mailto:${CONTACT_EMAIL}`}>{chunks}</a>,
-            })}
-          </p>
+          <div className={styles.contact}>
+            <div>
+              <p className={styles.contactTitle}>{question ?? t('legal.question')}</p>
+              <p className={styles.contactMail}>{t('footer.email')}</p>
+            </div>
+            <ButtonLink href={`mailto:${CONTACT_EMAIL}`} variant="secondary" icon="messages">
+              {t('footer.contact')}
+            </ButtonLink>
+          </div>
         </article>
       </div>
     </>

@@ -28,7 +28,7 @@ test('E01-REQ-08/09 choisir EN puis revenir', async ({ page, context }) => {
   await en.click();
   await expect(page).toHaveURL(/\/en\/a-propos$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('A network born from word of mouth');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('One community, without borders.');
   await expect(page.getByRole('banner').getByRole('link', { name: 'Join ConnectLène' })).toBeVisible();
   await expect(page.getByRole('banner').getByRole('radio', { name: 'English' })).toHaveAttribute('aria-checked', 'true');
 

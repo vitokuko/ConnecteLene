@@ -1,0 +1,678 @@
+{
+  "nav": {
+    "home": "Home",
+    "circles": "Circles",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "companies": "Companies",
+    "opportunities": "Opportunities",
+    "howItWorks": "How it works",
+    "guidelines": "Community guidelines",
+    "privacy": "Privacy",
+    "terms": "Terms of use",
+    "settings": "Settings",
+    "menu": "Menu",
+    "directory": "Directory",
+    "about": "About",
+    "events": "Events",
+    "blog": "Blog",
+    "posts": "Posts"
+  },
+  "common": {
+    "close": "Close",
+    "back": "Back",
+    "share": "Share",
+    "moreOptions": "More options",
+    "copyLink": "Copy link",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "save": "Save",
+    "done": "Done"
+  },
+  "search": {
+    "placeholder": "Search for a member, a skill…"
+  },
+  "auth": {
+    "login": "Log in",
+    "logout": "Log out",
+    "join": "Join ConnectLène",
+    "forgot": "Forgot your password?",
+    "sendCode": "Send me the code",
+    "checkEmail": "Check your email",
+    "code": "6-digit code",
+    "newPassword": "New password",
+    "showPassword": "Show password",
+    "signup": "Sign up"
+  },
+  "brand": {
+    "tagline": "The selective network for African talent",
+    "positioning": "African talent, all over the world",
+    "oneCommunity": "One community, no borders.",
+    "threeSteps": "Word of mouth, in three steps",
+    "cta": "Your network is worth more than your CV.",
+    "name": "ConnectLène",
+    "homeLink": "ConnectLène, back to home"
+  },
+  "home": {
+    "title": "Who can help you today?",
+    "hero": {
+      "title": "The selective network for African talent worldwide",
+      "lead": "On ConnectLène, you find the right person through recommendations, not job ads. Post a request and the community mentions the person who can help you.",
+      "secondary": "See how it works",
+      "socialProof": "{members, number} members in {countries, number} countries"
+    },
+    "figures": {
+      "title": "ConnectLène in figures",
+      "members": "{count, plural, one {member} other {members}}",
+      "countries": "{count, plural, one {country} other {countries}}",
+      "circles": "{count, plural, one {circle} other {circles}}"
+    },
+    "steps": {
+      "lead": "A request no longer gets lost in a chat thread: it reaches the right person.",
+      "ask": {
+        "title": "Post a request",
+        "body": "To the whole network or to a circle: a contact, some advice, a skill."
+      },
+      "mention": {
+        "title": "The community mentions",
+        "body": "A member who knows the right person mentions them with @name."
+      },
+      "write": {
+        "title": "Message them privately",
+        "body": "You talk in a private message, then thank the people who helped."
+      }
+    },
+    "values": {
+      "lead": "Circles by profession, never by city, bringing together talent across the continent and the diaspora.",
+      "mouth": {
+        "title": "Word of mouth, organised",
+        "body": "Every request is followed through until it is solved."
+      },
+      "trust": {
+        "title": "Trust, without a closed door",
+        "body": "Anyone can sign up. The “Verified member” badge, sponsorship and moderation keep the network strong."
+      },
+      "borders": {
+        "title": "African talent, everywhere",
+        "body": "Dakar, Paris, Dublin or elsewhere: one community, organised by profession."
+      }
+    },
+    "testimonials": {
+      "title": "What members say",
+      "anonymous": "Name hidden to protect the member’s privacy"
+    },
+    "cta": {
+      "body": "Anyone can join. Your verified badge will come from the members who recommend you."
+    }
+  },
+  "post": {
+    "request": "Request",
+    "create": "Post to the feed",
+    "requestsList": "Community requests",
+    "lookingFor": "Looking for: {skill}",
+    "publish": "Post",
+    "iKnowSomeone": "I know someone",
+    "iCanHelp": "I can help",
+    "counts": "{replies, plural, one {# reply} other {# replies}} · {mentions, plural, one {# mention} other {# mentions}}",
+    "markSolved": "Mark as solved",
+    "solved": "Request solved",
+    "thanks": "Send my thanks",
+    "noun": "Post",
+    "placeholder": "What’s new?",
+    "helpful": "Helpful",
+    "hide": "Hide this post",
+    "audience": {
+      "label": "Where to post (one or more)",
+      "network": "The whole network",
+      "circle": "A circle"
+    },
+    "published": "Request posted"
+  },
+  "mention": {
+    "action": "Mention someone",
+    "noun": "Mention"
+  },
+  "circle": {
+    "noun": "Circle",
+    "join": "Join the circle",
+    "leave": "Leave the circle"
+  },
+  "event": {
+    "noun": "Meetup",
+    "going": "I’m going",
+    "addCalendar": "Add to my calendar",
+    "upcoming": "Upcoming events",
+    "seeAll": "See all events",
+    "register": "Register for the event",
+    "formTitle": "Register",
+    "confirm": "Confirm my registration",
+    "confirmed": "Your registration is confirmed",
+    "free": "Free",
+    "programme": "Programme",
+    "organisedBy": "Organised by",
+    "propose": "Propose an event",
+    "share": "Share the event"
+  },
+  "invite": {
+    "sponsor": "Sponsor",
+    "action": "Invite someone you trust",
+    "link": "Your personal link",
+    "whatsapp": "Share on WhatsApp",
+    "mine": "My invitations",
+    "from": "{name} invites you",
+    "accept": "Accept the invitation",
+    "remind": "Send a reminder",
+    "shareVia": "Share my link"
+  },
+  "cap": {
+    "title": "Heading to…",
+    "question": "Where are you headed?",
+    "submit": "Set course",
+    "notifyCity": "Let members in {city} know",
+    "welcomers": "They can welcome you in {city}"
+  },
+  "comment": {
+    "noun": "Comment",
+    "reply": "Reply"
+  },
+  "profile": {
+    "available": "Available to help",
+    "verified": "Verified member",
+    "getVerified": "Get verified",
+    "badgeRequested": "Verification requested",
+    "experience": "Experience",
+    "import": "Import my experience",
+    "canHelpWith": "Can help with",
+    "edit": "Edit my profile",
+    "view": "View profile",
+    "completion": "Profile {percent}% complete"
+  },
+  "reco": {
+    "noun": "Recommendation",
+    "action": "Recommend a member",
+    "private": "Your recommendation stays private.",
+    "send": "Send recommendation"
+  },
+  "message": {
+    "writeTo": "Message {name}",
+    "whatsapp": "Continue on WhatsApp",
+    "failed": "Not sent · Retry",
+    "edit": "Edit",
+    "edited": "edited",
+    "copy": "Copy text",
+    "deleteForAll": "Delete for everyone",
+    "deletedByMe": "You deleted this message",
+    "typing": "{name} is typing…",
+    "read": "Read",
+    "attach": {
+      "label": "Attach",
+      "media": "Photo or video",
+      "camera": "Camera",
+      "document": "Document",
+      "gif": "GIF",
+      "link": "Link"
+    },
+    "voice": "Voice message",
+    "transcript": "Transcript available"
+  },
+  "network": {
+    "offline": "No connection. Your messages will be sent once you’re back online."
+  },
+  "notif": {
+    "markAllRead": "Mark all as read"
+  },
+  "company": {
+    "page": "Company page"
+  },
+  "job": {
+    "interested": "I’m interested",
+    "shareWithMember": "Share with a member",
+    "contactsThere": "My contacts work there",
+    "international": "Open to international candidates",
+    "type": {
+      "permanent": "Permanent contract",
+      "fixedTerm": "Fixed-term contract",
+      "internship": "Internship"
+    },
+    "mode": {
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    }
+  },
+  "settings": {
+    "language": "Language",
+    "appearance": "Appearance",
+    "visibility": "Visibility",
+    "inSearch": "Appear in search",
+    "autosave": "Changes are saved automatically.",
+    "readReceipts": "Read receipts",
+    "typing": "Typing indicator",
+    "onlineStatus": "My online status",
+    "whoCanMessage": {
+      "label": "Who can message me",
+      "all": "All members",
+      "circles": "My circles only"
+    },
+    "notifPreview": "Show message preview in notifications"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Automatic",
+    "autoHint": "Matches your device"
+  },
+  "account": {
+    "delete": "Delete my account",
+    "keep": "Keep my account",
+    "export": "Download my data"
+  },
+  "report": {
+    "action": "Report",
+    "post": "Report post",
+    "reason": {
+      "harassment": "Harassment or hurtful language",
+      "spam": "Unsolicited selling or spam",
+      "fake": "Fake identity",
+      "inappropriate": "Inappropriate content",
+      "other": "Other reason"
+    },
+    "send": "Send report",
+    "thanks": "Thanks, we’re on it",
+    "conversation": "Report conversation"
+  },
+  "block": {
+    "action": "Block",
+    "also": "Also block this person"
+  },
+  "state": {
+    "loading": "Loading…",
+    "noResults": "No one yet",
+    "askCommunity": "Ask the community",
+    "emptyFeed": "Your feed is quiet for now"
+  },
+  "onboarding": {
+    "checklist": "Getting started"
+  },
+  "toast": {
+    "postDeleted": "Post deleted · Undo"
+  },
+  "cookies": {
+    "title": "Cookies, only if you want them",
+    "reject": "Reject all",
+    "accept": "Accept all",
+    "customize": "Customize",
+    "label": "Cookie choices",
+    "body": "We only use the cookies required for the site: your language and this choice. Audience measurement is only set if you accept it.",
+    "learnMore": "Learn more",
+    "panelTitle": "Customize cookies",
+    "necessary": {
+      "title": "Necessary cookies",
+      "body": "Your language and your cookie choice.",
+      "status": "Always on"
+    },
+    "audience": {
+      "title": "Audience measurement",
+      "body": "Helps us know which pages are useful. Off by default."
+    },
+    "save": "Save my choices"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "verifications": "Verifications",
+    "reports": "Reports",
+    "status": {
+      "toReview": "To review",
+      "incomplete": "Incomplete",
+      "urgent": "Urgent",
+      "suspended": "Suspended",
+      "verified": "Verified",
+      "notVerified": "Not verified"
+    },
+    "approveBadge": "Approve badge",
+    "askDetails": "Ask for more details",
+    "decline": "Decline request",
+    "dismiss": "Dismiss",
+    "warn": "Warn",
+    "suspend30": "Suspend for 30 days",
+    "ban": "Ban permanently",
+    "applyDecision": "Apply decision",
+    "grantAccess": "Approve and grant access",
+    "log": "Recent decisions",
+    "export": "Export list",
+    "login": {
+      "title": "Team space"
+    },
+    "2fa": "Two-step verification",
+    "backupCode": "Use a backup code"
+  },
+  "access": {
+    "directoryMembersOnly": "The directory is for members only",
+    "postsMembersOnly": "Posts are for members only",
+    "haveReferral": "Got a referral link?",
+    "postsBadge": "Members-only posts"
+  },
+  "blog": {
+    "latest": "Latest articles",
+    "read": "Read the blog",
+    "all": "All articles",
+    "featured": "Featured",
+    "readingTime": "{minutes} min read",
+    "share": "Share the article",
+    "newsletter": "Never miss an article",
+    "subscribe": "Subscribe"
+  },
+  "share": {
+    "sms": "Text message",
+    "email": "Email",
+    "otherApps": "Other apps"
+  },
+  "conv": {
+    "markUnread": "Mark as unread",
+    "mute": "Mute",
+    "archive": "Archive",
+    "deleteForMe": "Delete from my inbox"
+  },
+  "language": {
+    "fr": {
+      "short": "FR",
+      "name": "Français"
+    },
+    "en": {
+      "short": "EN",
+      "name": "English"
+    }
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "mainNav": "Main menu",
+    "footerNav": "Footer",
+    "languageSwitch": "Site language"
+  },
+  "meta": {
+    "home": {
+      "title": "ConnectLène — The selective network for African talent",
+      "description": "On ConnectLène, African talent from all over the world find each other through recommendations: post a request and the community mentions the right person."
+    },
+    "about": {
+      "title": "About",
+      "description": "The story and mission of ConnectLène, the network for African talent worldwide."
+    },
+    "how": {
+      "title": "How it works",
+      "description": "Post a request, get a mention, message privately: ConnectLène word of mouth in four steps."
+    },
+    "charter": {
+      "title": "Community guidelines",
+      "description": "The ConnectLène community rules and how the team moderates."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "description": "How ConnectLène uses and protects your data."
+    },
+    "terms": {
+      "title": "Terms of use",
+      "description": "The ConnectLène terms of use."
+    },
+    "notFound": {
+      "title": "Page not found"
+    }
+  },
+  "about": {
+    "title": "A network born from word of mouth",
+    "lead": "ConnectLène brings together African talent, on the continent and in the diaspora, so they can find, recommend and help one another.",
+    "mission": {
+      "title": "Our mission",
+      "body1": "African talent is scattered and barely visible to one another. Finding the right person too often depends on the network you already have.",
+      "body2": "ConnectLène changes that: every member can ask, and the community answers by recommending the right person."
+    },
+    "history": {
+      "title": "Our story",
+      "y2024": {
+        "year": "2024",
+        "text": "Senegalese professionals in Senegal, France and Ireland start helping one another in a WhatsApp group."
+      },
+      "y2025": {
+        "year": "2025",
+        "text": "The group grows. Messages get lost and skills are impossible to find: the idea of a real network takes shape."
+      },
+      "y2026": {
+        "year": "2026",
+        "text": "ConnectLène launches. Anyone can join; you are found through recommendations."
+      }
+    },
+    "values": {
+      "title": "What guides us",
+      "help": {
+        "title": "Helping first",
+        "body": "You come to ask and to help, in turn."
+      },
+      "trust": {
+        "title": "Trust",
+        "body": "Verified badge, sponsorship and moderation: you know who you are talking to."
+      },
+      "borders": {
+        "title": "No borders",
+        "body": "Circles by profession, never by city: one community."
+      },
+      "discretion": {
+        "title": "Discretion",
+        "body": "Profiles and conversations stay between members. Recommendations are private."
+      }
+    },
+    "cta": {
+      "title": "Join the community",
+      "body": "Create your profile in a few minutes and post your first request."
+    }
+  },
+  "how": {
+    "title": "Find the right person, through recommendations",
+    "lead": "ConnectLène organises word of mouth: you ask, the community points you to someone, you talk privately.",
+    "steps": {
+      "title": "In four steps",
+      "ask": {
+        "title": "Post a request",
+        "body": "To the whole network, to one or more circles, or both. Just say what you are looking for."
+      },
+      "mention": {
+        "title": "The community mentions",
+        "body": "A member who knows the right person mentions them with @name. They are notified right away."
+      },
+      "write": {
+        "title": "Message privately",
+        "body": "You write to the person who was mentioned. The conversation shows the original request."
+      },
+      "solved": {
+        "title": "Request solved",
+        "body": "You mark the request as solved and send a private thank-you to the people who helped."
+      }
+    },
+    "trust": {
+      "title": "A community built on trust",
+      "verified": {
+        "title": "The “Verified member” badge",
+        "body": "Granted by the team after recommendations from verified members."
+      },
+      "sponsor": {
+        "title": "Sponsorship",
+        "body": "A member invites someone they trust with a personal link and vouches for them."
+      },
+      "moderation": {
+        "title": "Moderation",
+        "body": "Anyone can report content; the team decides within 48 hours."
+      }
+    },
+    "circles": {
+      "title": "Circles",
+      "body": "Circles bring members together by field of work, with no geographic borders. You post there, meet there and organise meetups there."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "free": {
+        "q": "Is ConnectLène free?",
+        "a": "Yes. Signing up and the member area are free."
+      },
+      "verified": {
+        "q": "How do I get the “Verified member” badge?",
+        "a": "Request it from your profile. After two recommendations from verified members, the team checks your profile and grants the badge."
+      },
+      "mentions": {
+        "q": "What is a mention for?",
+        "a": "When you know the person who can answer a request, you mention them with @name, up to three times per reply. They are notified, and the author of the request can message them."
+      },
+      "profile": {
+        "q": "Who can see my profile?",
+        "a": "Only signed-in members. A visitor to the site sees no profile, no name and no post."
+      },
+      "invite": {
+        "q": "How do I invite someone?",
+        "a": "From your member area, “Invite someone you trust” gives you a personal link to share on WhatsApp, by text message or by email. You become their sponsor."
+      }
+    },
+    "cta": {
+      "title": "Ready to ask, ready to help?",
+      "body": "Join ConnectLène and post your first request."
+    }
+  },
+  "charter": {
+    "title": "Community guidelines",
+    "lead": "ConnectLène is built on trust. These rules apply to every member, on the website and in the app.",
+    "rules": {
+      "title": "Our rules",
+      "respect": {
+        "title": "Respect every member",
+        "body": "No hurtful language, harassment or discrimination. You can disagree, politely."
+      },
+      "help": {
+        "title": "Ask, help",
+        "body": "Post genuine requests and mention someone only if you think they can help."
+      },
+      "identity": {
+        "title": "Be yourself",
+        "body": "Sign up under your real identity, with an accurate background."
+      },
+      "privacy": {
+        "title": "Keep private things private",
+        "body": "Do not share a message, a profile or a recommendation outside ConnectLène without the person’s consent."
+      },
+      "noSpam": {
+        "title": "No unsolicited selling",
+        "body": "No unsolicited advertising, spam or chain messages."
+      },
+      "report": {
+        "title": "Report",
+        "body": "Something shocks you? Report it: the team will look at it."
+      }
+    },
+    "moderation": {
+      "title": "How we moderate",
+      "body1": "Posts appear right away. Any member can report content; at the third report it is hidden until the team decides.",
+      "body2": "The team handles every report within 48 hours. Depending on severity: a warning, a 30-day suspension or a permanent ban, confirmed by an administrator."
+    }
+  },
+  "legal": {
+    "tabs": "Legal documents",
+    "toc": "Contents",
+    "updated": "Updated on 30 December 2026",
+    "contact": "Any questions? Write to us at <mail>{email}</mail>."
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "lead": "What we do with your data, in plain words.",
+    "sections": {
+      "s1": {
+        "title": "Who we are",
+        "body": "ConnectLène is the network for African talent worldwide. For any question about your data, write to contact@connectlene.com."
+      },
+      "s2": {
+        "title": "Why we use your data",
+        "body": "To show your profile, show you useful requests and verify profiles. We never sell your data."
+      },
+      "s3": {
+        "title": "The data we keep",
+        "body": "Your name, your email address, your background, your city, your WhatsApp number if you give it, your posts and your messages."
+      },
+      "s4": {
+        "title": "Who sees it",
+        "body": "Your profile is only visible to signed-in members. Your messages are only read by the people in the conversation. Your recommendations stay private."
+      },
+      "s5": {
+        "title": "Where it is hosted",
+        "body": "In the European Union, with providers that comply with the GDPR."
+      },
+      "s6": {
+        "title": "How long",
+        "body": "As long as your account exists. After a deletion request, your account is erased within 30 days; signing in again cancels the request. Data from people who register for an event without an account is anonymised after 6 months."
+      },
+      "s7": {
+        "title": "Cookies",
+        "body": "We only set two necessary cookies: your language and your cookie choice. No audience measurement tool is active. You can change your mind at any time with “Manage cookies” at the bottom of every page."
+      },
+      "s8": {
+        "title": "Your rights",
+        "body": "You can view, correct, download and delete your data from your settings, or by writing to contact@connectlene.com. You can also contact the data protection authority in your country."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of use",
+    "lead": "The ground rules for using ConnectLène.",
+    "sections": {
+      "s1": {
+        "title": "Purpose",
+        "body": "These terms govern the use of ConnectLène, on the website and in the app."
+      },
+      "s2": {
+        "title": "Your account",
+        "body": "You sign up under your real identity and keep your login details to yourself."
+      },
+      "s3": {
+        "title": "The “Verified member” badge",
+        "body": "It is granted by the team after recommendations from verified members. The team may remove it if profile information turns out to be false."
+      },
+      "s4": {
+        "title": "What you post",
+        "body": "You remain responsible for your posts and messages. They follow the Community guidelines."
+      },
+      "s5": {
+        "title": "Moderation",
+        "body": "The team may hide content, or warn, suspend or ban a member who does not follow the guidelines. Every decision is recorded in a log."
+      },
+      "s6": {
+        "title": "Events",
+        "body": "You can register for an event without an account. Each event may have its own terms, shown before you register."
+      },
+      "s7": {
+        "title": "Leaving",
+        "body": "You can delete your account at any time from your settings. Deletion becomes final after 30 days."
+      },
+      "s8": {
+        "title": "Contact",
+        "body": "For any question: contact@connectlene.com."
+      }
+    }
+  },
+  "notFound": {
+    "code": "Error 404",
+    "title": "We can’t find this page",
+    "body": "The address may be mistyped, or the page no longer exists.",
+    "home": "Back to home",
+    "explore": "Or explore"
+  },
+  "footer": {
+    "navTitle": "Navigation",
+    "followTitle": "Follow us",
+    "infoTitle": "Good to know",
+    "social": {
+      "linkedin": "LinkedIn",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    },
+    "contact": "Write to us",
+    "email": "contact@connectlene.com",
+    "copyright": "© {year} ConnectLène",
+    "manageCookies": "Manage cookies"
+  }
+}

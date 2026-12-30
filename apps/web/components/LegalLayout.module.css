@@ -1,0 +1,104 @@
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espace-8);
+  margin: var(--espace-32) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  padding: 0 var(--espace-20);
+  border: 2px solid var(--couleur-bordure-forte);
+  border-radius: var(--rayon-pilule);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--couleur-texte-principal);
+  background: var(--couleur-fond-page);
+}
+
+.tab[aria-current='page'] {
+  background: var(--couleur-fond-nuit);
+  border-color: var(--couleur-fond-nuit);
+  color: var(--couleur-texte-sur-nuit);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--espace-64);
+  padding-top: var(--espace-64);
+}
+
+.toc {
+  position: sticky;
+  top: 112px;
+  align-self: start;
+}
+
+.tocList {
+  margin: var(--espace-16) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: toc;
+}
+
+.tocLink {
+  display: flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  color: var(--couleur-texte-principal);
+  text-decoration: none;
+  border-left: 3px solid var(--couleur-bordure-douce);
+  padding-left: var(--espace-12);
+}
+
+.tocLink:hover {
+  border-left-color: var(--couleur-action-principale);
+  text-decoration: underline;
+}
+
+.article {
+  max-width: 72ch;
+}
+
+.section + .section {
+  margin-top: var(--espace-48);
+}
+
+.sectionTitle {
+  font-size: var(--texte-titre-t2-taille);
+  line-height: var(--texte-titre-t2-interligne);
+}
+
+.sectionBody {
+  margin-top: var(--espace-12);
+  font-size: var(--texte-web-grand-taille);
+  line-height: var(--texte-web-grand-interligne);
+}
+
+.contact {
+  margin-top: var(--espace-48);
+  padding: var(--espace-24);
+  border-radius: var(--rayon-l);
+  background: var(--couleur-fond-sable);
+}
+
+.contact a {
+  font-weight: 700;
+}
+
+@media (max-width: 1023px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: var(--espace-32);
+    padding-top: var(--espace-32);
+  }
+
+  .toc {
+    position: static;
+  }
+}

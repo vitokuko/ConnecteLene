@@ -1,0 +1,22 @@
+{
+  "name": "@connectlene/i18n",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Libellés FR/EN de ConnectLène (format ICU), issus du glossaire.",
+  "exports": {
+    ".": "./index.ts",
+    "./messages/fr.json": "./messages/fr.json",
+    "./messages/en.json": "./messages/en.json"
+  },
+  "scripts": {
+    "check": "tsx scripts/check.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@formatjs/icu-messageformat-parser": "3.5.24",
+    "@types/node": "26.6.12",
+    "tsx": "4.23.18",
+    "typescript": "6.0.3"
+  }
+}

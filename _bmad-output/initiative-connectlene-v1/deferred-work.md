@@ -1,0 +1,14 @@
+# Travail reporté
+
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-parcourt-le-site-public-en-francais-ou-en-anglai-plan.md`
+  summary: Ajouter un workflow CI qui lance `pnpm check` (i18n, texte en dur, types) et les tests e2e à chaque PR.
+  evidence: INV-4 parle d'« un script CI » ; les scripts existent et `build` dépend désormais d'eux, mais aucun fichier CI n'existe (hôte Git non choisi).
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-parcourt-le-site-public-en-francais-ou-en-anglai-plan.md`
+  summary: Relire les textes des pages contre Figma (W01b, W06, W11–W14, M01, M04), remplacer icônes et logo provisoires, et mettre les éventuels chiffres d'À propos derrière SHOW_FIGURES.
+  evidence: Figma n'a pas pu être lu pendant le build (quota MCP atteint) ; les textes ont été rédigés depuis le brief et le PRD.
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-parcourt-le-site-public-en-francais-ou-en-anglai-plan.md`
+  summary: Définir `metadataBase` avec le domaine de production pour que canonical et hreflang soient absolus.
+  evidence: maybe-false — `lib/metadata.ts` renvoie des chemins relatifs et aucun `metadataBase` n'existe ; à vérifier sur le HTML de production une fois le domaine choisi.
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-parcourt-le-site-public-en-francais-ou-en-anglai-plan.md`
+  summary: Trancher la taille des cibles tactiles : 44 px (intention du plan) ou 56/64 px (dossier §8).
+  evidence: maybe-false — le header « Rejoindre » fait 48 px ; le dossier §8 demande 64 px pour l'action principale.

@@ -1,0 +1,41 @@
+.quote {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: var(--texte-titre-t2-taille);
+  line-height: 1.4;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-12);
+  margin-top: var(--espace-20);
+}
+
+/* Photo et nom floutés : formes statiques, aucune donnée de membre (INV-1). */
+.blurredAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, var(--couleur-fond-or), var(--couleur-laterite-700));
+  filter: blur(4px);
+}
+
+.blurredName {
+  display: block;
+  width: 140px;
+  height: 16px;
+  border-radius: var(--rayon-pilule);
+  background: var(--couleur-texte-secondaire);
+  filter: blur(4px);
+  opacity: 0.6;
+}
+
+.role {
+  margin-top: var(--espace-8);
+  color: var(--couleur-texte-secondaire);
+}
+
+.figure {
+  margin: 0;
+}

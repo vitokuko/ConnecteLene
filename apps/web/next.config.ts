@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Les adresses inconnues sont servies par app/global-not-found.tsx (la racine est [locale]).
   experimental: { globalNotFound: true },
-  transpilePackages: ['@connectlene/i18n', '@connectlene/ui-tokens'],
+  transpilePackages: ['@connectlene/core', '@connectlene/i18n', '@connectlene/ui-tokens'],
 };
 
 export default withNextIntl(nextConfig);

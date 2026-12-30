@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "ConnectLène",
+    "slug": "connectlene",
+    "version": "0.1.0",
+    "scheme": "connectlene",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "bundleIdentifier": "com.connectlene.app", "supportsTablet": false },
+    "android": { "package": "com.connectlene.app" },
+    "plugins": ["expo-router", "expo-secure-store", "expo-localization", "expo-font", "expo-web-browser"],
+    "experiments": { "typedRoutes": false }
+  }
+}

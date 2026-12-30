@@ -2,17 +2,17 @@
  * INV-4 — aucun texte en dur : échoue si un fichier .tsx de l'interface contient
  * - du texte JSX littéral (`<p>Bonjour</p>`) ;
  * - une chaîne littérale en enfant JSX (`{'Bonjour'}`) ;
- * - un attribut lisible en dur (`alt`, `title`, `placeholder`, `aria-label`, `aria-description`, `label`).
+ * - un attribut lisible en dur (`alt`, `title`, `placeholder`, `aria-label`, `aria-description`, `label`, `accessibilityLabel`).
  * Les espaces seuls et la ponctuation sans lettre sont acceptés. Tout libellé vient de `packages/i18n`.
  */
 import { readdirSync, readFileSync, statSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join, relative } from 'node:path';
 import ts from 'typescript';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+// Lancé par `apps/web` et `apps/mobile`, chacun depuis son dossier.
+const root = process.cwd();
 const SCAN = ['app', 'components'];
-const TEXT_ATTRIBUTES = new Set(['alt', 'title', 'placeholder', 'aria-label', 'aria-description', 'aria-valuetext', 'label']);
+const TEXT_ATTRIBUTES = new Set(['alt', 'title', 'placeholder', 'aria-label', 'aria-description', 'aria-valuetext', 'label', 'accessibilityLabel', 'accessibilityHint']);
 const HAS_LETTER = /\p{L}/u;
 
 function files(dir: string): string[] {

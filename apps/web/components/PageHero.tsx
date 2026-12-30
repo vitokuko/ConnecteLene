@@ -1,15 +1,28 @@
 import type { ReactNode } from 'react';
 import styles from './Page.module.css';
 
-export function PageHero({ eyebrow, title, lead, children }: { eyebrow?: string; title: string; lead?: string; children?: ReactNode }) {
+/** Introduction de page sur fond sable. `display` : très grand titre (À propos). */
+export function PageHero({
+  eyebrow,
+  title,
+  lead,
+  display = false,
+  children,
+}: {
+  eyebrow: string;
+  title: string;
+  lead: string;
+  display?: boolean;
+  children?: ReactNode;
+}) {
   return (
-    <section className={styles.hero} aria-labelledby="page-title">
+    <section className={styles.intro} aria-labelledby="page-title">
       <div className="container">
-        {eyebrow && <p className={`texte-libelle ${styles.eyebrow}`}>{eyebrow}</p>}
-        <h1 id="page-title" className={styles.title}>
+        <p className={`texte-libelle ${styles.eyebrow}`}>{eyebrow}</p>
+        <h1 id="page-title" className={display ? styles.display : styles.title}>
           {title}
         </h1>
-        {lead && <p className={styles.lead}>{lead}</p>}
+        <p className={styles.lead}>{lead}</p>
         {children}
       </div>
     </section>

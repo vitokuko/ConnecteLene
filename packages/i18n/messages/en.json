@@ -17,7 +17,8 @@
     "about": "About",
     "events": "Events",
     "blog": "Blog",
-    "posts": "Posts"
+    "posts": "Posts",
+    "feed": "Feed"
   },
   "common": {
     "close": "Close",
@@ -29,10 +30,13 @@
     "continue": "Continue",
     "confirm": "Confirm",
     "save": "Save",
-    "done": "Done"
+    "done": "Done",
+    "retry": "Try again"
   },
   "search": {
-    "placeholder": "Search for a member, a skill…"
+    "placeholder": "Search for a member, a skill…",
+    "placeholderHome": "A member, a skill, a company",
+    "labelHome": "Search for a member, a skill or a company"
   },
   "auth": {
     "login": "Log in",
@@ -44,7 +48,57 @@
     "code": "6-digit code",
     "newPassword": "New password",
     "showPassword": "Show password",
-    "signup": "Sign up"
+    "signup": "Sign up",
+    "withLinkedin": "Continue with LinkedIn",
+    "withGoogle": "Continue with Google",
+    "linkedin": "LinkedIn",
+    "google": "Google",
+    "withEmail": "Use my email",
+    "email": "Email",
+    "password": "Password",
+    "hidePassword": "Hide password",
+    "createAccount": "Create my account",
+    "or": "or",
+    "backToSite": "Back to the site",
+    "signupTitle": "Join the circle",
+    "signupLead": "Access is immediate. The “Verified member” badge comes after a check by the team.",
+    "signupAppTitle": "Create your account",
+    "signupAppLead": "With LinkedIn, your name is already filled in.",
+    "perks": {
+      "circles": "Circles by profession, all over the world",
+      "free": "Free, no ads"
+    },
+    "terms": "By continuing, you accept the <charter>community guidelines</charter> and the <terms>terms of use</terms>.",
+    "nightPanel": "The selective network of African talent, all over the world.",
+    "notMemberJoin": "Not a member yet? Join ConnectLène",
+    "loginTitle": "Welcome back!",
+    "linkedinPrefill": "Your name is prefilled from LinkedIn",
+    "badgeLater": "“Verified member” badge granted after a check by the team",
+    "welcome": {
+      "title": "The circle of African talent",
+      "body": "Meet, recommend and move forward together, all over the world."
+    },
+    "haveAccount": "I already have an account",
+    "signupEmailTitle": "Create an account",
+    "forgotLead": "Enter the email of your account. We will send you a 6-digit code.",
+    "backToLogin": "Back to log in",
+    "checkEmailLead": "Code sent to {email}. It stays valid for 10 minutes.",
+    "spamHint": "Nothing received? Check your spam folder.",
+    "resendIn": "New code available in {seconds} s",
+    "resend": "Send the code again",
+    "changeEmail": "Change email address",
+    "newPasswordTitle": "Choose a new password",
+    "rules": {
+      "title": "Your password contains",
+      "length": "At least 8 characters",
+      "uppercase": "One capital letter",
+      "digit": "One number",
+      "done": "done",
+      "missing": "missing"
+    },
+    "confirmPassword": "Confirm the password",
+    "savePassword": "Save the password",
+    "passwordSaved": "Your password is saved."
   },
   "brand": {
     "tagline": "The selective network for African talent",
@@ -58,9 +112,9 @@
   "home": {
     "title": "Who can help you today?",
     "hero": {
-      "title": "The selective network for African talent worldwide",
-      "lead": "On ConnectLène, you find the right person through recommendations, not job ads. Post a request and the community mentions the person who can help you.",
-      "secondary": "See how it works",
+      "title": "The selective network of African talent",
+      "lead": "Find the right person through the people who know them. Post a request and the community mentions the right profiles.",
+      "secondary": "How it works",
       "socialProof": "{members, number} members in {countries, number} countries"
     },
     "figures": {
@@ -70,41 +124,34 @@
       "circles": "{count, plural, one {circle} other {circles}}"
     },
     "steps": {
-      "lead": "A request no longer gets lost in a chat thread: it reaches the right person.",
       "ask": {
         "title": "Post a request",
-        "body": "To the whole network or to a circle: a contact, some advice, a skill."
+        "body": "An expert, a partner, funding or clients. In two sentences."
       },
       "mention": {
-        "title": "The community mentions",
-        "body": "A member who knows the right person mentions them with @name."
+        "title": "The community mentions people",
+        "body": "Members who know the right person mention them under your request. They are notified."
       },
       "write": {
-        "title": "Message them privately",
-        "body": "You talk in a private message, then thank the people who helped."
-      }
-    },
-    "values": {
-      "lead": "Circles by profession, never by city, bringing together talent across the continent and the diaspora.",
-      "mouth": {
-        "title": "Word of mouth, organised",
-        "body": "Every request is followed through until it is solved."
-      },
-      "trust": {
-        "title": "Trust, without a closed door",
-        "body": "Anyone can sign up. The “Verified member” badge, sponsorship and moderation keep the network strong."
-      },
-      "borders": {
-        "title": "African talent, everywhere",
-        "body": "Dakar, Paris, Dublin or elsewhere: one community, organised by profession."
+        "title": "Write, then meet",
+        "body": "You choose who to contact. A message, a call, then a coffee in Dakar, Paris or Montréal."
       }
     },
     "testimonials": {
-      "title": "What members say",
-      "anonymous": "Name hidden to protect the member’s privacy"
+      "title": "One mention was enough",
+      "anonymous": "Name hidden to protect the member’s privacy",
+      "eyebrow": "They lived it"
     },
     "cta": {
-      "body": "Anyone can join. Your verified badge will come from the members who recommend you."
+      "body": "Join ConnectLène: access is immediate, the verified badge comes next."
+    },
+    "why": {
+      "eyebrow": "Why ConnectLène",
+      "countries": "Each circle brings together talent from every country.",
+      "recommend": "You find people through recommendations, not job ads.",
+      "badge": "“Verified member” badge after a check by the team.",
+      "circle": "Finance",
+      "circleHint": "A professional circle, in every country"
     }
   },
   "post": {
@@ -153,7 +200,9 @@
     "programme": "Programme",
     "organisedBy": "Organised by",
     "propose": "Propose an event",
-    "share": "Share the event"
+    "share": "Share the event",
+    "eyebrow": "Calendar",
+    "lead": "Open to everyone. Register online, member or not."
   },
   "invite": {
     "sponsor": "Sponsor",
@@ -293,7 +342,44 @@
     "emptyFeed": "Your feed is quiet for now"
   },
   "onboarding": {
-    "checklist": "Getting started"
+    "checklist": "Getting started",
+    "stepOf": "Step {step} of {total}",
+    "missing": "Fill in “{field}” to continue.",
+    "optional": "Optional",
+    "step1": {
+      "title": "Introduce yourself",
+      "fullName": "Full name",
+      "fullNameHint": "Shown on your card.",
+      "profession": "Profession",
+      "professionHint": "E.g. engineer, lawyer, designer…"
+    },
+    "step2": {
+      "title": "Where do you live?",
+      "lead": "Your city is visible to the community.",
+      "country": "Country",
+      "countryHint": "Your current country of residence.",
+      "city": "City",
+      "cityHint": "Visible to the whole community."
+    },
+    "step3": {
+      "title": "What are you looking for?",
+      "lead": "Choose as many answers as you like.",
+      "count": "{count, plural, one {# choice} other {# choices}}",
+      "options": {
+        "partner": "A business partner",
+        "experts": "Experts",
+        "clients": "Clients",
+        "opportunities": "Opportunities",
+        "newCity": "Heading to a new city"
+      }
+    },
+    "step4": {
+      "title": "Choose your circles",
+      "lead": "Each circle brings together talent from every country around one profession.",
+      "continue": "Continue · {count, plural, =0 {none chosen} other {# chosen}}",
+      "missing": "Choose at least one circle to continue.",
+      "selected": "Chosen"
+    }
   },
   "toast": {
     "postDeleted": "Post deleted · Undo"
@@ -351,7 +437,19 @@
     "directoryMembersOnly": "The directory is for members only",
     "postsMembersOnly": "Posts are for members only",
     "haveReferral": "Got a referral link?",
-    "postsBadge": "Members-only posts"
+    "postsBadge": "Members-only posts",
+    "profileMembersOnly": "Profiles are for members only",
+    "companyMembersOnly": "Company pages are for members only",
+    "opportunityMembersOnly": "Opportunities are for members only",
+    "circleMembersOnly": "Circles are for members only",
+    "feedMembersOnly": "The feed is for members only",
+    "membersOnly": "This page is for members only",
+    "body": "To protect our members, their profiles, companies and opportunities are only visible once you are logged in.",
+    "postsBody": "The news feed, the requests and the conversations of the community are only visible once you are logged in.",
+    "referralBody": "Open the link you received: it lets you join ConnectLène with the person who invited you.",
+    "directoryHeader": "Member directory",
+    "postsHeader": "Community posts",
+    "membersHeader": "Members area"
   },
   "blog": {
     "latest": "Latest articles",
@@ -388,7 +486,11 @@
     "skipToContent": "Skip to content",
     "mainNav": "Main menu",
     "footerNav": "Footer",
-    "languageSwitch": "Site language"
+    "languageSwitch": "Site language",
+    "memberNav": "Member menu",
+    "tabBar": "Main navigation",
+    "accountMenu": "My account",
+    "progress": "Onboarding progress"
   },
   "meta": {
     "home": {
@@ -420,162 +522,143 @@
     }
   },
   "about": {
-    "title": "A network born from word of mouth",
-    "lead": "ConnectLène brings together African talent, on the continent and in the diaspora, so they can find, recommend and help one another.",
-    "mission": {
-      "title": "Our mission",
-      "body1": "African talent is scattered and barely visible to one another. Finding the right person too often depends on the network you already have.",
-      "body2": "ConnectLène changes that: every member can ask, and the community answers by recommending the right person."
-    },
+    "title": "One community, without borders.",
+    "lead": "ConnectLène brings together African talent from around the world, from Dakar to Montréal, around one simple idea: peers recommending one another.",
     "history": {
-      "title": "Our story",
+      "title": "Our journey",
       "y2024": {
         "year": "2024",
-        "text": "Senegalese professionals in Senegal, France and Ireland start helping one another in a WhatsApp group."
+        "text": "A handful of engineers and entrepreneurs want recommendations to travel beyond WhatsApp groups.",
+        "title": "The idea is born in Dakar"
       },
       "y2025": {
         "year": "2025",
-        "text": "The group grows. Messages get lost and skills are impossible to find: the idea of a real network takes shape."
+        "text": "Tech, Finance and Health open their doors. The first requests find an answer within hours.",
+        "title": "The first circles"
       },
       "y2026": {
         "year": "2026",
-        "text": "ConnectLène launches. Anyone can join; you are found through recommendations."
+        "text": "The community opens to every country. Anyone can join; you are found through recommendations.",
+        "title": "African talent from around the world"
       }
     },
     "values": {
       "title": "What guides us",
-      "help": {
-        "title": "Helping first",
-        "body": "You come to ask and to help, in turn."
-      },
       "trust": {
         "title": "Trust",
-        "body": "Verified badge, sponsorship and moderation: you know who you are talking to."
+        "body": "Verified profiles and signed recommendations. Everyone knows who they are talking to."
       },
-      "borders": {
-        "title": "No borders",
-        "body": "Circles by profession, never by city: one community."
+      "teranga": {
+        "title": "Teranga",
+        "body": "Welcoming everyone like family. We answer, we guide, we introduce."
       },
-      "discretion": {
-        "title": "Discretion",
-        "body": "Profiles and conversations stay between members. Recommendations are private."
+      "sharing": {
+        "title": "Passing it on",
+        "body": "The most experienced sponsor the newcomers. Knowledge flows both ways."
       }
     },
     "cta": {
-      "title": "Join the community",
-      "body": "Create your profile in a few minutes and post your first request."
+      "title": "Want to write the next chapter with us?"
+    },
+    "origin": {
+      "eyebrow": "Where ConnectLène comes from",
+      "title": "It all started with an observation",
+      "body1": "African talent is everywhere: in Dakar, Paris, Montréal, Lagos or Dubai. Yet when you look for an expert, a partner or simple advice, you often end up searching alone.",
+      "body2": "ConnectLène was born in Dakar to change that. A network where peers recommend one another, where every request finds an answer thanks to the community, whatever the profession or country."
     }
   },
   "how": {
-    "title": "Find the right person, through recommendations",
-    "lead": "ConnectLène organises word of mouth: you ask, the community points you to someone, you talk privately.",
+    "title": "Word of mouth, only better",
+    "lead": "ConnectLène brings together African talent from around the world. You are found through recommendations, not job ads.",
     "steps": {
-      "title": "In four steps",
       "ask": {
         "title": "Post a request",
-        "body": "To the whole network, to one or more circles, or both. Just say what you are looking for."
+        "body": "An expert, a partner, funding or clients. In two sentences."
       },
       "mention": {
-        "title": "The community mentions",
-        "body": "A member who knows the right person mentions them with @name. They are notified right away."
+        "title": "The community mentions people",
+        "body": "Those who know the right person mention them with “@”. They are notified, and you choose who to contact."
       },
-      "write": {
-        "title": "Message privately",
-        "body": "You write to the person who was mentioned. The conversation shows the original request."
+      "join": {
+        "title": "Join the circle",
+        "body": "Sign up in a minute with LinkedIn, Google or your email. Access is immediate; the “Verified member” badge comes after a check by the team."
       },
-      "solved": {
-        "title": "Request solved",
-        "body": "You mark the request as solved and send a private thank-you to the people who helped."
+      "meet": {
+        "title": "Meet up",
+        "body": "In the circles for your profession, at meetups, or with “Heading to…” when you arrive in a new city."
       }
-    },
-    "trust": {
-      "title": "A community built on trust",
-      "verified": {
-        "title": "The “Verified member” badge",
-        "body": "Granted by the team after recommendations from verified members."
-      },
-      "sponsor": {
-        "title": "Sponsorship",
-        "body": "A member invites someone they trust with a personal link and vouches for them."
-      },
-      "moderation": {
-        "title": "Moderation",
-        "body": "Anyone can report content; the team decides within 48 hours."
-      }
-    },
-    "circles": {
-      "title": "Circles",
-      "body": "Circles bring members together by field of work, with no geographic borders. You post there, meet there and organise meetups there."
     },
     "faq": {
       "title": "Frequently asked questions",
       "free": {
-        "q": "Is ConnectLène free?",
+        "q": "Is it free?",
         "a": "Yes. Signing up and the member area are free."
       },
       "verified": {
-        "q": "How do I get the “Verified member” badge?",
-        "a": "Request it from your profile. After two recommendations from verified members, the team checks your profile and grants the badge."
+        "q": "What is the “Verified member” badge for?",
+        "a": "It shows that the team has checked your profile. Request it from your profile, after two recommendations from verified members."
       },
       "mentions": {
-        "q": "What is a mention for?",
+        "q": "How do mentions work?",
         "a": "When you know the person who can answer a request, you mention them with @name, up to three times per reply. They are notified, and the author of the request can message them."
       },
       "profile": {
         "q": "Who can see my profile?",
         "a": "Only signed-in members. A visitor to the site sees no profile, no name and no post."
       },
-      "invite": {
-        "q": "How do I invite someone?",
-        "a": "From your member area, “Invite someone you trust” gives you a personal link to share on WhatsApp, by text message or by email. You become their sponsor."
+      "who": {
+        "q": "Who can join ConnectLène?",
+        "a": "Professionals who are African or of African descent, wherever they live. Access is immediate, verification comes next."
       }
     },
     "cta": {
-      "title": "Ready to ask, ready to help?",
-      "body": "Join ConnectLène and post your first request."
+      "title": "Ready to join the circle?"
     }
   },
   "charter": {
     "title": "Community guidelines",
-    "lead": "ConnectLène is built on trust. These rules apply to every member, on the website and in the app.",
+    "lead": "Six simple rules so that everyone feels at home. By joining ConnectLène, you commit to following them.",
     "rules": {
-      "title": "Our rules",
-      "respect": {
-        "title": "Respect every member",
-        "body": "No hurtful language, harassment or discrimination. You can disagree, politely."
-      },
-      "help": {
-        "title": "Ask, help",
-        "body": "Post genuine requests and mention someone only if you think they can help."
-      },
-      "identity": {
-        "title": "Be yourself",
-        "body": "Sign up under your real identity, with an accurate background."
-      },
-      "privacy": {
-        "title": "Keep private things private",
-        "body": "Do not share a message, a profile or a recommendation outside ConnectLène without the person’s consent."
-      },
       "noSpam": {
-        "title": "No unsolicited selling",
-        "body": "No unsolicited advertising, spam or chain messages."
+        "title": "Helping, not soliciting",
+        "body": "Requests and posts are there to help one another. No hard selling, no mass messages, no repeated promotional links."
       },
       "report": {
-        "title": "Report",
-        "body": "Something shocks you? Report it: the team will look at it."
+        "title": "Report rather than reply",
+        "body": "Does some content bother you? Use “Report” on the post or profile. The team reviews every report within 48 hours.",
+        "item1": "First breach: a reminder of the guidelines.",
+        "item2": "Second breach: a 30-day suspension.",
+        "item3": "Serious breach: permanent exclusion, confirmed by an administrator."
+      },
+      "kindness": {
+        "title": "Kindness first",
+        "body": "Speak to others the way you would like to be spoken to. Criticise an idea, yes; target a person, never."
+      },
+      "sincerity": {
+        "title": "Recommend sincerely",
+        "body": "Only mention someone if you know their work. A recommendation commits your name as much as theirs.",
+        "item1": "Mention at most 3 people per comment.",
+        "item2": "Say in one sentence why you recommend them.",
+        "item3": "The person mentioned remains free to reply or not."
+      },
+      "circle": {
+        "title": "What is said in a circle",
+        "body": "What is said in a circle stays in the circle. Do not share a conversation or a screenshot without the consent of the people concerned."
+      },
+      "profile": {
+        "title": "An honest profile",
+        "body": "Your name, background and skills must be your own. The “Verified member” badge can be withdrawn in case of abuse."
       }
     },
-    "moderation": {
-      "title": "How we moderate",
-      "body1": "Posts appear right away. Any member can report content; at the third report it is hidden until the team decides.",
-      "body2": "The team handles every report within 48 hours. Depending on severity: a warning, a 30-day suspension or a permanent ban, confirmed by an administrator."
-    }
+    "eyebrow": "Community",
+    "question": "A question about the guidelines?"
   },
   "legal": {
     "tabs": "Legal documents",
     "toc": "Contents",
     "updated": "Updated on 30 December 2026",
-    "contact": "Any questions? Write to us at <mail>{email}</mail>."
+    "eyebrow": "Legal information",
+    "question": "A question about your data?"
   },
   "privacy": {
     "title": "Privacy policy",
@@ -655,15 +738,14 @@
   },
   "notFound": {
     "code": "Error 404",
-    "title": "We can’t find this page",
-    "body": "The address may be mistyped, or the page no longer exists.",
+    "title": "This path leads nowhere",
+    "body": "The page may have moved, or it no longer exists. Let’s get back on the road together.",
     "home": "Back to home",
     "explore": "Or explore"
   },
   "footer": {
     "navTitle": "Navigation",
     "followTitle": "Follow us",
-    "infoTitle": "Good to know",
     "social": {
       "linkedin": "LinkedIn",
       "facebook": "Facebook",
@@ -672,7 +754,53 @@
     },
     "contact": "Write to us",
     "email": "contact@connectlene.com",
-    "copyright": "© {year} ConnectLène",
-    "manageCookies": "Manage cookies"
+    "copyright": "ConnectLène © {year} — All rights reserved",
+    "manageCookies": "Manage cookies",
+    "pitch": "The network of African talent worldwide. Where connections become opportunities.",
+    "memberTitle": "Member area",
+    "contactTitle": "Contact",
+    "faq": "Frequently asked questions"
+  },
+  "errors": {
+    "invalidCredentials": "Incorrect email or password.",
+    "emailTaken": "An account already exists with this email.",
+    "emailInvalid": "Enter a valid email address.",
+    "passwordWeak": "The password does not meet all the rules yet.",
+    "passwordRequired": "Enter your password.",
+    "codeInvalid": "This code is wrong or has expired.",
+    "codeFormat": "Enter the 6 digits of the code.",
+    "passwordMismatch": "The two passwords do not match.",
+    "provider": "Signing in with this service did not work. Try again or use your email.",
+    "generic": "Something went wrong. Try again.",
+    "unauthenticated": "Your session has expired. Log in again.",
+    "invalidInput": "Some details are not valid.",
+    "stepLocked": "Finish the previous step first.",
+    "unknownCircle": "This circle does not exist.",
+    "rateLimited": "Wait a moment before trying again.",
+    "errorPrefix": "Error:"
+  },
+  "member": {
+    "greeting": "Hello {name}",
+    "greetingNoName": "Hello",
+    "checklistProgress": "{done, plural, one {# step} other {# steps}} of {total}",
+    "checklist": {
+      "profile": "Complete my profile",
+      "circles": "Join 2 circles",
+      "circlesHint": "To see the requests in your profession",
+      "invite": "Invite someone close",
+      "inviteHint": "ConnectLène grows through recommendation",
+      "done": "Done",
+      "todo": "To do"
+    },
+    "emptyFeedBody": "Requests and posts from your circles will appear here.",
+    "comingSoon": "Coming soon",
+    "comingSoonBody": "This part of ConnectLène is coming soon. Thank you for your patience.",
+    "pages": {
+      "memberProfile": "Member profile",
+      "company": "Company page",
+      "opportunity": "Opportunity",
+      "circle": "Circle",
+      "post": "Post"
+    }
   }
 }

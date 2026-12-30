@@ -1,0 +1,113 @@
+.progress {
+  display: grid;
+  gap: var(--espace-8);
+  color: var(--couleur-texte-secondaire);
+  font-weight: 700;
+}
+
+.bar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 6px;
+}
+
+.bar span {
+  height: 6px;
+  border-radius: var(--rayon-pilule);
+  background: var(--couleur-bordure-douce);
+}
+
+.bar .done {
+  background: var(--couleur-action-principale);
+}
+
+.choices,
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espace-12);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cards {
+  display: grid;
+}
+
+.choice,
+.cardChoice {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-8);
+  min-height: var(--cible-confort);
+  padding: 0 var(--espace-20);
+  border: 1px solid var(--couleur-bordure-forte);
+  border-radius: var(--rayon-pilule);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cardChoice {
+  display: flex;
+  gap: var(--espace-16);
+  min-height: 72px;
+  border: 2px solid var(--couleur-bordure-douce);
+  border-radius: var(--rayon-l);
+  font-size: var(--texte-titre-t3-taille);
+}
+
+/* La vraie case couvre tout le choix : clic, clavier et lecteur d'écran restent natifs. */
+.choice input,
+.cardChoice input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choice:has(input:focus-visible),
+.cardChoice:has(input:focus-visible) {
+  outline: var(--focus-epaisseur) solid var(--couleur-bordure-focus);
+  outline-offset: 2px;
+}
+
+.choice:has(input:checked) {
+  background: var(--couleur-fond-nuit);
+  color: var(--couleur-texte-sur-nuit);
+}
+
+.cardChoice:has(input:checked) {
+  border-color: var(--couleur-bordure-forte);
+  background: var(--couleur-fond-sable);
+}
+
+.medallion,
+.mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--couleur-fond-sable);
+}
+
+.mark {
+  width: 28px;
+  height: 28px;
+  margin-left: auto;
+  border: 2px solid var(--couleur-bordure-forte);
+  background: transparent;
+}
+
+.cardChoice:has(input:checked) :is(.medallion, .mark) {
+  background: var(--couleur-fond-nuit);
+  color: var(--couleur-texte-sur-nuit);
+}

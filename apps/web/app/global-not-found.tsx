@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { hasLocale } from 'next-intl';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
+import { DocumentShell } from '@/components/DocumentShell';
 import { NotFoundContent } from '@/components/NotFoundContent';
-import { SiteShell } from '@/components/SiteShell';
+import { PublicChrome } from '@/components/PublicChrome';
 
 async function currentLocale() {
   const locale = await getLocale();
@@ -21,8 +22,10 @@ export async function generateMetadata(): Promise<Metadata> {
  */
 export default async function GlobalNotFound() {
   return (
-    <SiteShell locale={await currentLocale()}>
-      <NotFoundContent />
-    </SiteShell>
+    <DocumentShell locale={await currentLocale()}>
+      <PublicChrome>
+        <NotFoundContent />
+      </PublicChrome>
+    </DocumentShell>
   );
 }

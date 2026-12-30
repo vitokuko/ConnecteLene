@@ -10,32 +10,7 @@
   display: flex;
   align-items: center;
   gap: var(--espace-24);
-  min-height: 80px;
-}
-
-.logo {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--espace-12);
-  min-height: var(--cible-min);
-  font-family: var(--police-titre);
-  font-size: 24px;
-  font-weight: 700;
-  text-decoration: none;
-  color: var(--couleur-texte-principal);
-  white-space: nowrap;
-}
-
-.logoMark {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: conic-gradient(
-    var(--couleur-action-principale) 0 25%,
-    var(--couleur-fond-or) 0 50%,
-    var(--couleur-fond-nuit) 0 75%,
-    var(--couleur-laterite-700) 0
-  );
+  min-height: 88px;
 }
 
 .nav {
@@ -44,7 +19,7 @@
 
 .navList {
   display: flex;
-  gap: var(--espace-8);
+  gap: var(--espace-24);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -54,9 +29,9 @@
   display: inline-flex;
   align-items: center;
   min-height: var(--cible-min);
-  padding: 0 var(--espace-12);
+  padding-top: 3px;
   color: var(--couleur-texte-principal);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
   border-bottom: 3px solid transparent;
 }
@@ -65,27 +40,16 @@
   border-bottom-color: var(--couleur-bordure-douce);
 }
 
-/* Lien actif : trait + graisse, pas la couleur seule. */
+/* Lien actif : trait sous le mot, pas la couleur seule. */
 .navLink[aria-current='page'] {
   border-bottom-color: var(--couleur-action-principale);
-  font-weight: 800;
+  color: var(--couleur-action-principale);
 }
 
 .actions {
   display: flex;
   align-items: center;
-  gap: var(--espace-16);
-}
-
-.login {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--cible-min);
-  padding: 0 var(--espace-8);
-  font-weight: 700;
-  color: var(--couleur-texte-principal);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  gap: var(--espace-8);
 }
 
 .menuButton {
@@ -95,23 +59,14 @@
   gap: var(--espace-8);
   min-height: var(--cible-min);
   padding: 0 var(--espace-16);
-  border: 2px solid var(--couleur-bordure-forte);
-  border-radius: var(--rayon-pilule);
+  border: 0;
+  border-radius: var(--rayon-l);
   background: transparent;
   font-weight: 700;
   cursor: pointer;
 }
 
-.menuIcon {
-  width: 20px;
-  height: 14px;
-  background:
-    linear-gradient(currentColor 0 0) top / 100% 2px no-repeat,
-    linear-gradient(currentColor 0 0) center / 100% 2px no-repeat,
-    linear-gradient(currentColor 0 0) bottom / 100% 2px no-repeat;
-}
-
-@media (max-width: 1099px) {
+@media (max-width: 1239px) {
   .nav,
   .actions {
     display: none;

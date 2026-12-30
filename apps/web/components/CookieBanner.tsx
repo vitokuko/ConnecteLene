@@ -122,7 +122,7 @@ export function CookieBanner({ initialOpen, initialAudience }: { initialOpen: bo
         >
           {t('customize')}
         </Button>
-        <Button size="medium" onClick={() => decide({ v: CONSENT_VERSION, audience: true })}>
+        <Button variant="secondary" size="medium" onClick={() => decide({ v: CONSENT_VERSION, audience: true })}>
           {t('accept')}
         </Button>
       </div>

@@ -1,0 +1,22 @@
+{
+  "name": "@connectlene/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Règles métier, validation des entrées et conventions d'API partagées par le web, l'API et l'application (INV-13).",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "tsx": "4.23.18",
+    "typescript": "6.0.3"
+  }
+}

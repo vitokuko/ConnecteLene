@@ -2,20 +2,23 @@
 
 import { useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { Link } from '@/i18n/navigation';
+import { withNext } from '@/lib/access';
 import { routes } from '@/lib/site';
 import { ButtonLink } from './Button';
+import { Icon } from './Icon';
 import { LanguageSwitch } from './LanguageSwitch';
 import { Logo } from './Logo';
 import { MobileMenu } from './MobileMenu';
 import { NavLinks } from './NavLinks';
 import styles from './SiteHeader.module.css';
 
-/** En-tête du site public (Figma 131:678) ; sous 1100 px, bouton « Menu » qui ouvre M04. */
-export function SiteHeader() {
+/** En-tête du site public (Figma 131:678) ; sous 1240 px, bouton « Menu » qui ouvre M04. */
+export function SiteHeader({ next }: { next?: string }) {
   const t = useTranslations();
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const login = next ? withNext(routes.login, next) : routes.login;
+  const join = next ? withNext(routes.join, next) : routes.join;
 
   return (
     <header className={styles.header}>
@@ -26,10 +29,10 @@ export function SiteHeader() {
         </nav>
         <div className={styles.actions}>
           <LanguageSwitch />
-          <Link href={routes.login} className={styles.login}>
+          <ButtonLink href={login} variant="secondary" size="medium">
             {t('auth.login')}
-          </Link>
-          <ButtonLink href={routes.join} size="medium">
+          </ButtonLink>
+          <ButtonLink href={join} size="medium">
             {t('auth.join')}
           </ButtonLink>
         </div>
@@ -41,11 +44,13 @@ export function SiteHeader() {
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen(true)}
         >
-          <span aria-hidden="true" className={styles.menuIcon} />
+          <Icon name="menu" />
           {t('nav.menu')}
         </button>
       </div>
       <MobileMenu
+        login={login}
+        join={join}
         open={menuOpen}
         onClose={() => {
           setMenuOpen(false);

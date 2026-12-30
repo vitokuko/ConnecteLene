@@ -1,0 +1,15 @@
+{
+  "name": "@connectlene/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Schéma, migrations et politiques RLS de ConnectLène (Supabase).",
+  "scripts": {
+    "env:local": "tsx scripts/write-env.ts",
+    "env:cloud": "tsx scripts/write-env.ts cloud"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "tsx": "4.23.18"
+  }
+}

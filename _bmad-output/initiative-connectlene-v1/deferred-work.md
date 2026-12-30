@@ -12,3 +12,9 @@
 - source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-parcourt-le-site-public-en-francais-ou-en-anglai-plan.md`
   summary: Trancher la taille des cibles tactiles : 44 px (intention du plan) ou 56/64 px (dossier §8).
   evidence: maybe-false — le header « Rejoindre » fait 48 px ; le dossier §8 demande 64 px pour l'action principale.
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-bloque-par-une-page-reservee-cree-son-compte-et-plan.md`
+  summary: Transmettre l'adresse IP du visiteur à Supabase Auth, ou limiter les essais côté web, avant la mise en ligne.
+  evidence: les appels d'authentification partent du serveur web ; les limites par adresse IP de Supabase (connexions, essais de code) comptent donc tous les visiteurs ensemble.
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-bloque-par-une-page-reservee-cree-son-compte-et-plan.md`
+  summary: Décider comment protéger un compte e-mail non confirmé quand la même adresse se connecte ensuite avec Google ou LinkedIn.
+  evidence: E01-REQ-19 supprime la confirmation d'e-mail ; quelqu'un peut créer un compte avec l'adresse d'une autre personne, et Supabase peut y rattacher ensuite la connexion Google de cette personne.

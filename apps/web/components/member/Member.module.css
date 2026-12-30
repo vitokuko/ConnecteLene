@@ -1,0 +1,341 @@
+.header {
+  border-bottom: 1px solid var(--couleur-bordure-douce);
+  background: var(--couleur-fond-page);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espace-8) var(--espace-24);
+  padding-block: var(--espace-12);
+}
+
+.nav {
+  margin-inline: auto;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--espace-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 72px;
+  min-height: var(--cible-confort);
+  padding: var(--espace-8) 6px;
+  color: var(--couleur-texte-secondaire);
+  text-decoration: none;
+}
+
+.linkIcon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 32px;
+  border-radius: var(--rayon-pilule);
+}
+
+.link:hover .linkIcon {
+  background: var(--couleur-fond-sable);
+}
+
+.link[aria-current] {
+  color: var(--couleur-texte-principal);
+  font-weight: 700;
+}
+
+.link[aria-current] .linkIcon {
+  background: var(--couleur-fond-or);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espace-8) var(--espace-16);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-32);
+  min-height: 60vh;
+  padding-block: var(--espace-48) var(--espace-96);
+}
+
+.title {
+  font-family: var(--police-titre);
+  font-weight: 600;
+  font-size: var(--texte-web-t1-taille);
+  line-height: var(--texte-web-t1-interligne);
+}
+
+.home {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 720px);
+  align-items: start;
+  gap: var(--espace-32);
+}
+
+.column {
+  display: grid;
+  gap: var(--espace-32);
+}
+
+.greeting {
+  color: var(--couleur-texte-secondaire);
+}
+
+.profile {
+  overflow: hidden;
+  padding-bottom: var(--espace-24);
+  border: 1px solid var(--couleur-bordure-douce);
+  border-radius: 24px;
+  text-align: center;
+}
+
+.profileTop {
+  padding-top: 52px;
+  background: var(--couleur-fond-nuit);
+}
+
+.avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin: -32px auto var(--espace-12);
+  border: 3px solid var(--couleur-fond-surface);
+  border-radius: 50%;
+  background: var(--couleur-fond-nuit);
+  color: var(--couleur-texte-sur-nuit);
+  font-weight: 700;
+}
+
+.profileName {
+  padding-inline: var(--espace-16);
+  font-size: var(--texte-titre-t3-taille);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: var(--espace-12);
+  max-width: 720px;
+  padding: var(--espace-32) var(--espace-24);
+  border-radius: 24px;
+  background: var(--couleur-fond-sable);
+  text-align: center;
+}
+
+.medallion {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--couleur-fond-surface);
+}
+
+.accessCard .medallion {
+  background: var(--couleur-fond-or-doux);
+}
+
+.progressText {
+  margin-top: var(--espace-12);
+  font-weight: 700;
+}
+
+.progress {
+  height: 8px;
+  margin-top: var(--espace-8);
+  overflow: hidden;
+  border-radius: var(--rayon-pilule);
+  background: var(--couleur-fond-sable);
+}
+
+.progress > div {
+  height: 100%;
+  background: var(--couleur-action-principale);
+}
+
+.taskIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--couleur-fond-or-doux);
+}
+
+.card {
+  padding: var(--espace-24);
+  border: 1px solid var(--couleur-bordure-douce);
+  border-radius: 24px;
+  background: var(--couleur-fond-surface);
+}
+
+.cardTitle {
+  font-size: var(--texte-titre-t2-taille);
+  line-height: var(--texte-titre-t2-interligne);
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  margin: var(--espace-16) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-16);
+  min-height: var(--cible-confort);
+  padding-block: var(--espace-8);
+  border-top: 1px solid var(--couleur-bordure-douce);
+}
+
+.taskLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  font-weight: 700;
+}
+
+.hint {
+  color: var(--couleur-texte-secondaire);
+}
+
+.state {
+  flex: none;
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.state[data-done='true'] {
+  color: var(--couleur-retour-succes);
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+  padding: 56px var(--espace-20) 80px;
+}
+
+.band {
+  padding-block: 56px;
+  background: var(--couleur-fond-sable);
+}
+
+.bandTitle {
+  font-family: var(--police-titre);
+  font-size: var(--texte-web-t1-taille);
+  font-weight: 600;
+  line-height: var(--texte-web-t1-interligne);
+}
+
+.preview {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.accessCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espace-16);
+  max-width: 680px;
+  margin-inline: auto;
+  padding: var(--espace-48);
+  border: 1px solid var(--couleur-bordure-douce);
+  border-radius: 28px;
+  background: var(--couleur-fond-surface);
+  box-shadow: 0 16px 48px rgb(14 19 32 / 0.14);
+  text-align: center;
+}
+
+.accessTitle {
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+@media (max-width: 1023px) {
+  .home {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .profile {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .nav {
+    order: 1;
+    width: 100%;
+  }
+
+  .list {
+    justify-content: space-between;
+  }
+
+  .link {
+    min-width: 0;
+    padding-inline: 0;
+    font-size: var(--texte-petit-taille);
+  }
+
+  .bar {
+    column-gap: var(--espace-8);
+  }
+
+  .actions {
+    gap: var(--espace-8);
+    margin-left: auto;
+  }
+
+  .actions form button {
+    padding-inline: var(--espace-8);
+  }
+
+  .main {
+    padding-block: var(--espace-24) var(--espace-48);
+  }
+
+  .band {
+    padding-block: var(--espace-32);
+  }
+
+  .stage {
+    padding-block: var(--espace-24) var(--espace-48);
+  }
+
+  .accessCard {
+    padding: var(--espace-32) var(--espace-24);
+  }
+
+  .task .hint,
+  .state {
+    font-size: var(--texte-petit-taille);
+  }
+}

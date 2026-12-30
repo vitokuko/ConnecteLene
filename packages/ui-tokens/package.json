@@ -4,7 +4,11 @@
   "private": true,
   "description": "Variables du design system Teranga (Figma), partagées par le web et l'application.",
   "exports": {
+    ".": "./index.ts",
     "./tokens.css": "./tokens.css"
   },
-  "files": ["tokens.css"]
+  "files": [
+    "index.ts",
+    "tokens.css"
+  ]
 }

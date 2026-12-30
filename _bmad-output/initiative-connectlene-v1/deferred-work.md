@@ -18,3 +18,6 @@
 - source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-bloque-par-une-page-reservee-cree-son-compte-et-plan.md`
   summary: Décider comment protéger un compte e-mail non confirmé quand la même adresse se connecte ensuite avec Google ou LinkedIn.
   evidence: E01-REQ-19 supprime la confirmation d'e-mail ; quelqu'un peut créer un compte avec l'adresse d'une autre personne, et Supabase peut y rattacher ensuite la connexion Google de cette personne.
+- source_plan: `_bmad-output/initiative-connectlene-v1/tickets/epic-acces-et-inscription/tickets/story-un-visiteur-bloque-par-une-page-reservee-cree-son-compte-et-plan.md`
+  summary: Au lancement, poser `SITE_INDEXABLE=1` sur Vercel, séparer la base de production de la base de test et passer Vercel sur une offre commerciale.
+  evidence: depuis le 2026-12-31 un site de test est en ligne pour la cliente, caché des moteurs de recherche (`next.config.ts`), relié au projet Supabase de développement, sur l'offre Hobby.

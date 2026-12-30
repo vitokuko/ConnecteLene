@@ -17,6 +17,10 @@
         "!.next/cache/**"
       ],
       "env": [
+        "SITE_INDEXABLE",
+        "SUPABASE_URL",
+        "SUPABASE_PUBLISHABLE_KEY",
+        "SUPABASE_SECRET_KEY",
         "SHOW_FIGURES",
         "SHOW_TESTIMONIALS"
       ]

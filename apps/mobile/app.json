@@ -2,13 +2,19 @@
   "expo": {
     "name": "ConnectLène",
     "slug": "connectlene",
+    "owner": "souaibou",
     "version": "0.1.0",
     "scheme": "connectlene",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
+    "icon": "./assets/icone.png",
     "ios": { "bundleIdentifier": "com.connectlene.app", "supportsTablet": false },
-    "android": { "package": "com.connectlene.app" },
+    "android": {
+      "package": "com.connectlene.app",
+      "adaptiveIcon": { "foregroundImage": "./assets/icone-avant.png", "backgroundColor": "#0E1320" }
+    },
     "plugins": ["expo-router", "expo-secure-store", "expo-localization", "expo-font", "expo-web-browser"],
-    "experiments": { "typedRoutes": false }
+    "experiments": { "typedRoutes": false },
+    "extra": { "eas": { "projectId": "7c7c34f0-3711-4ec4-bfcc-7a7a2d98d84a" } }
   }
 }

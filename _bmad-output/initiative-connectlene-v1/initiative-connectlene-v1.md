@@ -98,6 +98,7 @@ Mesures lues depuis la date de bascule (OQ-10) dans le tableau de bord B01. Cont
 ## References
 
 - prd — _bmad-output/initiative-connectlene-v1/prd-connectlene-v1/prd-connectlene-v1.md, section Epic map
+- architecture — _bmad-output/initiative-connectlene-v1/arch-spine-connectlene-v1/arch-spine-connectlene-v1.md
 - brief — _bmad-output/brief-connectlene/brief-connectlene.md
 - design — _bmad-output/ux-connectlene/EXPERIENCE.md
 - design — _bmad-output/ux-connectlene/decisions-ux.md

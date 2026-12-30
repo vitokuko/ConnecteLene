@@ -450,6 +450,18 @@ enabled = true
 [remotes.dev]
 project_id = "dlvujmcsuqgoaizxueqo"
 
+# Site de test en ligne (connectlene.vercel.app), en plus des adresses locales.
+[remotes.dev.auth]
+site_url = "https://connectlene.vercel.app"
+additional_redirect_urls = [
+  "https://connectlene.vercel.app/**",
+  "http://localhost:3000/**",
+  "http://127.0.0.1:3000/**",
+  "http://localhost:3200/**",
+  "connectlene://**",
+  "exp://**",
+]
+
 [remotes.dev.auth.rate_limit]
 sign_in_sign_ups = 30
 token_verifications = 30

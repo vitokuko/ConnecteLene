@@ -1,0 +1,18 @@
+/* Frise « manjak » : bandes colorées, signature graphique de Teranga. Purement décorative. */
+.frieze {
+  height: 12px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--couleur-action-principale) 0 48px,
+    var(--couleur-fond-or) 48px 72px,
+    var(--couleur-fond-nuit) 72px 96px,
+    var(--couleur-fond-sable) 96px 120px,
+    var(--couleur-laterite-700) 120px 136px,
+    var(--couleur-fond-or) 136px 160px
+  );
+}
+
+.thin {
+  height: 6px;
+}

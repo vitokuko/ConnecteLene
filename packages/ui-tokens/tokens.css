@@ -1,0 +1,129 @@
+/*
+ * Design system « Teranga » — variables Figma (collection « Couleurs », mode Clair),
+ * styles de texte et espacements. Les noms suivent Figma : couleur/<groupe>/<nom>
+ * devient --couleur-<groupe>-<nom>. Ne jamais écrire une valeur en dur dans un composant.
+ * Les polices sont fournies par l'application via --font-fraunces et --font-manrope.
+ */
+:root {
+  /* Fonds */
+  --couleur-fond-page: #ffffff;
+  --couleur-fond-surface: #ffffff;
+  --couleur-fond-sable: #f3e6d3;
+  --couleur-fond-nuit: #0e1320;
+  --couleur-fond-or: #d9a441;
+
+  /* Textes */
+  --couleur-texte-principal: #1a1410;
+  --couleur-texte-secondaire: #6e5a48;
+  --couleur-texte-sur-action: #ffffff;
+  --couleur-texte-sur-nuit: #f3e6d3;
+  --couleur-texte-sur-nuit-secondaire: #d9c7ae;
+  --couleur-texte-sur-or: #1a1410;
+
+  /* Actions */
+  --couleur-action-principale: #a84a23;
+  --couleur-action-principale-pressee: #8a3b1b;
+
+  /* Palette */
+  --couleur-laterite-700: #8a3b1b;
+
+  /* Bordures */
+  --couleur-bordure-douce: #e6d9c6;
+  --couleur-bordure-forte: #1a1410;
+  --couleur-bordure-focus: #8a3b1b;
+  --couleur-bordure-focus-sur-nuit: #d9a441;
+
+  /* Rayons */
+  --rayon-s: 8px;
+  --rayon-m: 12px;
+  --rayon-l: 16px;
+  --rayon-pilule: 999px;
+
+  /* Espacements */
+  --espace-8: 8px;
+  --espace-12: 12px;
+  --espace-16: 16px;
+  --espace-20: 20px;
+  --espace-24: 24px;
+  --espace-32: 32px;
+  --espace-48: 48px;
+  --espace-64: 64px;
+  --espace-96: 96px;
+
+  /* Polices */
+  --police-titre: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --police-texte: var(--font-manrope), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Styles de texte (taille / interlignage) */
+  --texte-web-display-taille: 64px;
+  --texte-web-display-interligne: 1.08;
+  --texte-web-t1-taille: 44px;
+  --texte-web-t1-interligne: 1.15;
+  --texte-titre-t2-taille: 24px;
+  --texte-titre-t2-interligne: 1.25;
+  --texte-titre-t3-taille: 20px;
+  --texte-titre-t3-interligne: 1.3;
+  --texte-web-grand-taille: 20px;
+  --texte-web-grand-interligne: 1.5;
+  --texte-corps-taille: 16px;
+  --texte-corps-interligne: 1.5;
+  --texte-libelle-taille: 16px;
+  --texte-libelle-espacement: 0.08em;
+  --texte-bouton-taille: 18px;
+  --texte-petit-taille: 14px;
+
+  /* Accessibilité */
+  --focus-epaisseur: 3px;
+  --cible-min: 44px;
+  --cible-confort: 56px;
+}
+
+/* Styles de texte, prêts à l'emploi */
+.texte-web-display {
+  font-family: var(--police-titre);
+  font-size: var(--texte-web-display-taille);
+  line-height: var(--texte-web-display-interligne);
+  font-weight: 600;
+}
+.texte-web-t1 {
+  font-family: var(--police-titre);
+  font-size: var(--texte-web-t1-taille);
+  line-height: var(--texte-web-t1-interligne);
+  font-weight: 600;
+}
+.texte-titre-t2 {
+  font-family: var(--police-titre);
+  font-size: var(--texte-titre-t2-taille);
+  line-height: var(--texte-titre-t2-interligne);
+  font-weight: 600;
+}
+.texte-web-grand {
+  font-family: var(--police-texte);
+  font-size: var(--texte-web-grand-taille);
+  line-height: var(--texte-web-grand-interligne);
+}
+.texte-corps {
+  font-family: var(--police-texte);
+  font-size: var(--texte-corps-taille);
+  line-height: var(--texte-corps-interligne);
+}
+.texte-libelle {
+  font-family: var(--police-texte);
+  font-size: var(--texte-libelle-taille);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--texte-libelle-espacement);
+}
+.texte-bouton {
+  font-family: var(--police-texte);
+  font-size: var(--texte-bouton-taille);
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --texte-web-display-taille: 40px;
+    --texte-web-t1-taille: 32px;
+    --texte-web-grand-taille: 18px;
+  }
+}

@@ -3,14 +3,14 @@ title: 'E01 S1 — Site public FR/EN (socle du monorepo)'
 type: feature
 ticket: '1'
 created: '2026-12-30'
-status: ready-for-dev
+status: built
 baseline_revision: '17b28015dcdc505afce3c1cd3c3fb13741dfef50'
 route: full
 route_source: auto
 risk: medium
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-connectlene-v1/arch-spine-connectlene-v1/arch-spine-connectlene-v1.md
@@ -80,14 +80,14 @@ Projet neuf : aucun fichier existant à réutiliser. Sources :
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `package.json`, `pnpm-workspace.yaml`, `turbo.json`, `tsconfig.base.json`, `.gitignore`, `.nvmrc` (26) -- monorepo pnpm + Turborepo -- AD-1.
-- [ ] `packages/ui-tokens/tokens.css` -- variables CSS nommées comme Figma (`--couleur-texte-principal`…) et styles de texte -- une source pour web et app.
-- [ ] `packages/i18n/messages/{fr,en}.json`, `packages/i18n/scripts/check.ts` -- messages + contrôle parité des clés et syntaxe ICU -- INV-4.
-- [ ] `apps/web` (Next.js 16.5, next-intl, `next/font` Fraunces + Manrope, CSS Modules) -- `middleware`/`proxy` de langue, `app/[locale]/layout.tsx`, pages des 6 routes, `not-found.tsx` -- E01-REQ-01, 08–11.
-- [ ] `apps/web/components/` -- `SiteHeader`, `MobileMenu` (M04, dialogue plein écran, Échap ferme, focus piégé), `LanguageSwitch`, `SiteFooter`, `CookieBanner` (+ panneau « Personnaliser » : un interrupteur « Mesure d'audience », désactivé par défaut), `Button`, `ManjakFrieze`, `LegalLayout` (sommaire + article, onglets Confidentialité/Conditions) -- E01-REQ-06, 07, 32.
-- [ ] `apps/web/lib/content.ts` -- `getUpcomingEvents()` et `getLatestArticles()` renvoient `[]` -- E01-REQ-03/04.
-- [ ] `apps/web/scripts/no-hardcoded-text.ts` -- échoue sur un texte JSX littéral hors clés -- INV-4.
-- [ ] `apps/web/e2e/*.spec.ts` (Playwright + axe) -- une spec par ligne de la matrice, audit axe sur chaque page en 1440 et 390 px -- vérification.
+- [x] `package.json`, `pnpm-workspace.yaml`, `turbo.json`, `tsconfig.base.json`, `.gitignore`, `.nvmrc` (26) -- monorepo pnpm + Turborepo -- AD-1.
+- [x] `packages/ui-tokens/tokens.css` -- variables CSS nommées comme Figma (`--couleur-texte-principal`…) et styles de texte -- une source pour web et app.
+- [x] `packages/i18n/messages/{fr,en}.json`, `packages/i18n/scripts/check.ts` -- messages + contrôle parité des clés et syntaxe ICU -- INV-4.
+- [x] `apps/web` (Next.js 16.5, next-intl, `next/font` Fraunces + Manrope, CSS Modules) -- `middleware`/`proxy` de langue, `app/[locale]/layout.tsx`, pages des 6 routes, `not-found.tsx` -- E01-REQ-01, 08–11.
+- [x] `apps/web/components/` -- `SiteHeader`, `MobileMenu` (M04, dialogue plein écran, Échap ferme, focus piégé), `LanguageSwitch`, `SiteFooter`, `CookieBanner` (+ panneau « Personnaliser » : un interrupteur « Mesure d'audience », désactivé par défaut), `Button`, `ManjakFrieze`, `LegalLayout` (sommaire + article, onglets Confidentialité/Conditions) -- E01-REQ-06, 07, 32.
+- [x] `apps/web/lib/content.ts` -- `getUpcomingEvents()` et `getLatestArticles()` renvoient `[]` -- E01-REQ-03/04.
+- [x] `apps/web/scripts/no-hardcoded-text.ts` -- échoue sur un texte JSX littéral hors clés -- INV-4.
+- [x] `apps/web/e2e/*.spec.ts` (Playwright + axe) -- une spec par ligne de la matrice, audit axe sur chaque page en 1440 et 390 px -- vérification.
 
 **Acceptance Criteria:**
 - WHEN un visiteur ouvre une page publique sur 390 px, le site shall afficher l'en-tête mobile avec « Menu », et le menu M04 shall reprendre les entrées du menu public et la langue.
@@ -110,3 +110,18 @@ Projet neuf : aucun fichier existant à réutiliser. Sources :
 - `pnpm --filter @connectlene/i18n check` -- expected: 0 clé manquante, 0 erreur ICU.
 - `pnpm --filter web lint:text` -- expected: 0 texte en dur.
 - `pnpm --filter web test:e2e` -- expected: toutes les specs vertes, 0 violation axe AA.
+
+## Review Triage Log
+
+| # | Finding | Verdict | Route | Evidence |
+|---|---------|---------|-------|----------|
+| 1 | INV-4 : `build` ne dépend pas de `lint:text`, aucun workflow CI | medium | patch (dépendance) + defer (workflow) | `turbo.json` : `build` dépend de `^build`, `^check` seulement ; pas de `.github/`. L'hôte Git et la CI ne sont pas encore choisis. |
+| 2 | E01-REQ-05 : chiffres d'À propos hors `SHOW_FIGURES` | low | defer | La page n'affiche aucun chiffre (pas de clé `about.figures*`), donc l'exigence est tenue ; le réglage n'a rien à masquer tant que les textes Figma de W11 n'ont pas été relus. |
+| 3 | Bascule de langue : nom accessible « Français » pour « FR » (WCAG 2.5.3) | medium | patch | `LanguageSwitch.tsx:60` `aria-label={t('language.${l}.name')}`. |
+| 4 | `ContentList` : liens `<a>` sans langue | low | patch | `ContentList.tsx` `<a href={item.href}>` ; inactif tant que les sources sont vides, correction directe. |
+| 5 | `metadataBase` absent : canonical/hreflang relatifs | maybe-false | defer | Le build n'affiche aucun avertissement ; l'origine en production dépend du domaine, non choisi. À trancher quand le domaine sera connu. |
+| 6 | Bandeau rouvert : interrupteur remis à « désactivé » | medium | patch | `CookieBanner.tsx` `useState(false)` jamais relu depuis `cl_consent` ni mis à jour par `decide`. |
+| 7 | E-mail de contact légal en texte simple | low | patch | `LegalLayout.tsx:69` texte simple alors que `.contact a` est stylé. |
+| 8 | Contrôle typographique incomplet (début de chaîne, nombre + unité) | low | rejeté | Correctif = nouvelles règles de contrôle, peu de chances d'être rencontré en S1. |
+| 9 | Cibles 56/64 px du dossier §8 au lieu de 44 px | maybe-false | defer | L'intention figée dit « cibles ≥ 44 px » ; le dossier demande plus. Conflit de sources à trancher avec l'UX. |
+| 10 | `pnpm --filter web test:e2e` échoue sans build préalable | low | rejeté | La vérification du plan lance `pnpm turbo build` avant ; `pnpm test:e2e` à la racine construit d'abord. |

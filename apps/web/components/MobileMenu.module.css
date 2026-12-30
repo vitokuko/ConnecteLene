@@ -1,0 +1,112 @@
+.dialog {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--couleur-fond-page);
+  color: var(--couleur-texte-principal);
+}
+
+.dialog::backdrop {
+  background: rgb(14 19 32 / 0.6);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding-bottom: var(--espace-32);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  border-bottom: 1px solid var(--couleur-bordure-douce);
+}
+
+.close {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-8);
+  min-height: var(--cible-min);
+  padding: 0 var(--espace-16);
+  border: 2px solid var(--couleur-bordure-forte);
+  border-radius: var(--rayon-pilule);
+  background: transparent;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.closeIcon {
+  position: relative;
+  width: 14px;
+  height: 14px;
+}
+
+.closeIcon::before,
+.closeIcon::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: -1px;
+  width: 16px;
+  height: 2px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.closeIcon::after {
+  transform: rotate(-45deg);
+}
+
+.title {
+  margin-top: var(--espace-24);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: var(--espace-16) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  min-height: var(--cible-confort);
+  border-bottom: 1px solid var(--couleur-bordure-douce);
+  font-family: var(--police-titre);
+  font-size: var(--texte-titre-t2-taille);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--couleur-texte-principal);
+}
+
+.link[aria-current='page'] {
+  text-decoration: underline;
+  text-decoration-color: var(--couleur-action-principale);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
+}
+
+.language {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-16);
+  margin-top: var(--espace-32);
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-12);
+  margin-top: var(--espace-32);
+}

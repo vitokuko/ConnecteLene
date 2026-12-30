@@ -1,0 +1,10 @@
+{
+  "name": "@connectlene/ui-tokens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Variables du design system Teranga (Figma), partagées par le web et l'application.",
+  "exports": {
+    "./tokens.css": "./tokens.css"
+  },
+  "files": ["tokens.css"]
+}
